@@ -12,15 +12,15 @@ registry fixes (add/change registry values), and hosts fixes (edit the Windows h
 file). It also ships an editor for user-submitted fixes.
 
 - UI: **Avalonia** desktop app, MVVM via **CommunityToolkit.Mvvm**.
-- Runtime: **.NET 10**, nullable enabled, implicit usings, file-scoped namespaces.
+- Runtime: **.NET 11**, nullable enabled, implicit usings, file-scoped namespaces.
 - Persistence: **SQLite** via EF Core (`Superheater.db`).
-- Networking: `HttpClient` against GitHub raw JSON and S3; fixes archives are verified
+- Networking: `HttpClient` against GitHub raw JSON and Cloudflare Worker storage; fixes archives are verified
   with SHA-256 (the legacy `MD5` field is obsolete).
 - Content DB: versioned JSON files under `db/` (`fixes.json`, `news.json`, `data.json`).
 
 ## Build, run, test
 
-The projects target **.NET 10** (`net10.0`); CI installs the `10.0.x` SDK. Central package
+The projects target **.NET 11** (`net11.0`); CI installs the `11.0.x` SDK. Central package
 management is on (`Directory.Packages.props`); never hard-code package versions in a
 `.csproj`.
 
@@ -39,14 +39,12 @@ with shared fixtures in `Tests.Core`:
 dotnet test --project ./src/Tests.Unit/Tests.Unit.csproj --no-build
 # tests that touch real storage/network/OS and must run sequentially (Windows + Linux CI)
 dotnet test --project ./src/Tests.Unit.Sequential/Tests.Unit.Sequential.csproj --no-build
-# database integrity + MinIO (needs MINIO_ACCESS_KEY / MINIO_SECRET_KEY)
-dotnet test --project ./src/Tests.Database/Tests.Database.csproj --no-build
+# catalog integrity and public Cloudflare permissions
+dotnet test --project ./src/Tests.Database/Tests.Database.csproj --no-build --filter-not-trait StoragePermissions=Credentialed --filter-not-trait StoragePermissions=External
 ```
 
 - `Tests.Unit` and `Tests.Unit.Sequential` run in the normal CI pass on Windows and Linux.
-- `Tests.Database` hits real external services (GitHub/S3/MinIO) or requires an elevated
-  shell, so it is expected to fail without the MinIO secrets / admin rights; CI runs it
-  separately (on `db/**` changes).
+- Database tests exercise live Cloudflare catalog downloads, listing and uniquely named public uploads under the Superheater test prefix. The protected checks require UPLOAD_SECRET and read the Worker endpoint from db/data.json. CI supplies the secret only in the protected master job. Catalog entries for objects absent from the Worker retain their legacy download URLs until those objects are migrated. The manual external-catalog job checks legacy and third-party links.
 - `Tests.Core` is a non-test library holding the shared `Helpers` and test resources; the
   test projects reference it.
 - Always build and run the affected test project after a change. There is no separate
@@ -67,7 +65,7 @@ src/
   Tests.Core        Shared test helpers and resources (non-test library).
   Tests.Unit        xunit v3 pure unit tests.
   Tests.Unit.Sequential  xunit v3 tests that touch real storage/network/OS.
-  Tests.Database    xunit v3 database-integrity and MinIO tests.
+  Tests.Database    xunit v3 database integrity and Worker storage tests.
 db/                 fixes/news/data JSON databases shipped with the app.
 ```
 
@@ -172,14 +170,13 @@ Tests are split into projects by category, with shared fixtures in `Tests.Core`:
 - `src/Tests.Core` — non-test library with the shared `Helpers` and test resources
   (`Resources/`). Referenced by every test project; do not add tests here.
 - `src/Tests.Unit` — pure unit tests that do not touch the real filesystem, network, OS
-  state (hosts/registry), or MinIO. Use fakes (`ConfigProviderFake`, `*ProviderFake`,
+  state (hosts/registry), or Cloudflare storage. Use fakes (`ConfigProviderFake`, `*ProviderFake`,
   `Moq`, stubs). Runs in the normal CI pass on Windows and Linux.
 - `src/Tests.Unit.Sequential` — tests that touch real storage/network/OS (install/uninstall
   against a game folder, temp files, the real hosts file/registry, GitHub/S3) and must run
   sequentially (`xunit.runner.json` sets `parallelizeTestCollections: false`). Runs in the
   normal CI pass.
-- `src/Tests.Database` — database-integrity and MinIO tests; needs
-  `MINIO_ACCESS_KEY` / `MINIO_SECRET_KEY`. Runs separately (on `db/**` changes).
+- `src/Tests.Database` — catalog and Worker storage tests. Protected checks read the endpoint from db/data.json and use UPLOAD_SECRET.
 
 - One test class per subject, `sealed`, named `<Type>Tests`, namespace matching the project
   (`Tests.Unit`, `Tests.Unit.Sequential`, `Tests.Database`).
@@ -187,14 +184,14 @@ Tests are split into projects by category, with shared fixtures in `Tests.Core`:
 - Test observable behavior through public APIs; avoid testing private members.
 - Put a test in the lowest category that can run it: prefer `Tests.Unit`; use
   `Tests.Unit.Sequential` when it touches real storage/network/OS; use `Tests.Database`
-  only when it needs MinIO or validates `db/*.json`.
+  only when it needs live Worker access or validates `db/*.json`.
 - Do not use `[Collection("Sync")]`; the sequential project serializes via
   `xunit.runner.json`.
 
 ## Guardrails
 
 - Never hard-code package versions; edit `Directory.Packages.props`.
-- Never commit secrets, tokens, or the MinIO credentials.
+- Never commit secrets, tokens, or the Worker upload credential.
 - Do not change `Directory.Build.props` shared properties (TFM, version, nullable,
   analyzer mode) as a shortcut for a local compile fix.
 - Keep `db/*.json` valid: they are validated by the database tests and CI.
@@ -205,3 +202,5 @@ Tests are split into projects by category, with shared fixtures in `Tests.Core`:
 - Never commit, amend, push, or open pull requests unless the user explicitly asks.
 - Commit messages start with a capital letter and use `Fixed` / `Added` / `Updated`
   rather than `Fix` / `Add` / `Update`.
+
+Release builds use the master commit that passed Build and test. Automatic releases also require [release] in that push commit message. Manual dispatch verifies a successful Build and test run for its selected master commit. Store SIGNPATH_API_TOKEN in the release-signing environment and CLOUDFLARE_UPLOAD_REFERER in cloudflare-storage.

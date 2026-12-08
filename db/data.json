@@ -1,6 +1,5 @@
 {
-  "UploadFolder": "https://s3-nl.hostkey.com/b8743306-fgsfds/uploads/superheater",
-  "S3Endpoint": "https://s3-nl.hostkey.com",
-  "S3Bucket": "b8743306-fgsfds",
+  "UploadFolder": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/uploads/superheater",
+  "S3Endpoint": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/",
   "S3SubFolder": "superheater"
 }

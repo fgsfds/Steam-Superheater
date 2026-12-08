@@ -1,28 +1,64 @@
 name: Create release
 
 on:
-  push:
+  workflow_run:
+    workflows: ["Build and test"]
+    types: [completed]
     branches:
       - master
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
+  verify-build:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/master') ||
+      (github.event_name == 'workflow_run' &&
+       github.event.workflow_run.event == 'push' &&
+       github.event.workflow_run.head_repository.full_name == github.repository &&
+       github.event.workflow_run.conclusion == 'success' &&
+       contains(github.event.workflow_run.head_commit.message, '[release]'))
+    outputs:
+      sha: ${{ steps.commit.outputs.sha }}
+    steps:
+      - name: Select tested commit
+        id: commit
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+            count=$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/workflows/build-and-test.yml/runs" \
+              -f branch=master -f event=push -f status=success -f head_sha="$RELEASE_SHA" --jq '.total_count')
+            if [ "$count" -eq 0 ]; then
+              echo "::error::Build and test must pass on the selected master commit before release."
+              exit 1
+            fi
+          fi
+          echo "sha=$RELEASE_SHA" >> "$GITHUB_OUTPUT"
+
 
   build-windows:
     name: Build Windows
+    needs: verify-build
+    environment: release-signing
     runs-on: windows-latest
     outputs:
       version_nodots: ${{ steps.get_version.outputs.version_nodots }}
       version_dotted: ${{ steps.get_version.outputs.version_dotted }}
-    if: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[release]') }}
 
     steps:
 
       - name: Checkout
         uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.verify-build.outputs.sha }}
 
       - name: Setup .NET
         uses: actions/setup-dotnet@v6
@@ -83,13 +119,14 @@ jobs:
   build-linux:
     name: Build Linux
     runs-on: ubuntu-latest
-    needs: build-windows
-    if: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[release]') }}
+    needs: [verify-build, build-windows]
 
     steps:
 
       - name: Checkout
         uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.verify-build.outputs.sha }}
 
       - name: Setup .NET
         uses: actions/setup-dotnet@v6
@@ -122,11 +159,13 @@ jobs:
 
   release:
     name: Create release
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     needs:
+      - verify-build
       - build-windows
       - build-linux
-    if: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[release]') }}
     steps:
       - name: Download Windows artifact
         uses: actions/download-artifact@v8
@@ -143,6 +182,7 @@ jobs:
       - name: Create release (and upload assets)
         uses: ncipollo/release-action@v1
         with:
+          commit: ${{ needs.verify-build.outputs.sha }}
           tag: ${{ needs.build-windows.outputs.version_dotted}}
           name: v${{ needs.build-windows.outputs.version_dotted }}
           body: |

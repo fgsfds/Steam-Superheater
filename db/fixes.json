@@ -5,7 +5,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/build/raze_1102.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/build/raze_1102.zip",
         "FileSize": 17979940,
         "MD5": "9E91F8E7E0C2A632B29AF3AF30B26C09",
         "Sha256": "0CE8B034DD09352BB2F815A573E9F1A58616D00840A48AD771989B258B4A2B70",
@@ -18,7 +18,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/common/xidi_420_dinput8_x86.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/common/xidi_420_dinput8_x86.zip",
         "FileSize": 146293,
         "MD5": "BF850AB9058E05654248D341DAB65AAB",
         "Sha256": "271550A4B04C0B95262D215C7E17D1BDE4F2D4DE8F6528BACAB471C11A76A7F2",
@@ -43,7 +43,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/agarest_zero_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/agarest_zero_nointro.zip",
         "FileSize": 4807,
         "MD5": "6AD373FFF818EB15768E828A2AB7BA4A",
         "Sha256": "3C939A2762FA25C29231ED868DE96111C0482D261742173CE2D8B2FC32597DD6",
@@ -66,7 +66,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/age_of_wonders_crashfix.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/age_of_wonders_crashfix.zip",
         "FileSize": 76076,
         "MD5": "32861E3B68005E799B667E3C9AD1C531",
         "Sha256": "41C221E641D1D2A963A0CB44AC3304487D3EF8A5A6790599A1F41FE9F247F4F4",
@@ -164,7 +164,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/alien_isolation_mothervr_081.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/alien_isolation_mothervr_081.zip",
         "FileSize": 6435276,
         "MD5": "BF63E254EBD08FF3DB44AC6C516C29CE",
         "Sha256": "A448F1312B8970715221C5BA091F550A62E0EFB04ADE4AD196F65B6FC371E555",
@@ -236,7 +236,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/aliens_colonial_marines_overhaul_v6_2.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/aliens_colonial_marines_overhaul_v6_2.zip",
         "FileSize": 722038024,
         "FilesToDelete": [
           "PecanGame\\CookedPCConsole\\DEFGEN_UnlocksVersus_SF.upk.uncompressed_size",
@@ -261,7 +261,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/aliens_colonial_marines_teather.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/aliens_colonial_marines_teather.zip",
         "FileSize": 7958,
         "InstallFolder": "PecanGame\\Config",
         "MD5": "DD0695160A7C4F5A6A794C32D7CAD2B4",
@@ -308,7 +308,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/anachronox_widescreen.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/anachronox_widescreen.zip",
         "FileSize": 8752161,
         "Variants": [
           "1024x600",
@@ -381,7 +381,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/ass_creed/ass_creed_1_black_bars.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/ass_creed/ass_creed_1_black_bars.zip",
         "FileSize": 15170296,
         "MD5": "E0D02EED60D5D98BF04DDD59BF8CF319",
         "Sha256": "5D5946B895D0F3F3B7F3CDEA6BFC4019423DD259C805F76661D1B395F1477DFF",
@@ -397,7 +397,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/ass_creed/ass_creed_1_eagle_patch.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/ass_creed/ass_creed_1_eagle_patch.zip",
         "FileSize": 1109458,
         "ConfigFile": "scripts\\EaglePatchAC1.ini",
         "MD5": "664C557522C6E396E089636FED6B4FFE",
@@ -459,7 +459,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/ass_creed/ass_creed_2_eagle_patch.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/ass_creed/ass_creed_2_eagle_patch.zip",
         "FileSize": 1109180,
         "ConfigFile": "scripts\\EaglePatchAC2.ini",
         "MD5": "4D1C58445479AE50BDDEC4BC453DF179",
@@ -489,7 +489,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/batman_1_bmlauncher.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/batman_1_bmlauncher.zip",
         "FileSize": 6043005,
         "InstallFolder": "Binaries",
         "MD5": "811CA7364E3517153A32CE98753FEDEB",
@@ -521,7 +521,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/batman_1_dlc.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/batman_1_dlc.zip",
         "FileSize": 368547949,
         "MD5": "230C26C2E79F9421744DF1C1AF523943",
         "Sha256": "82E45107AC1384909A2D5A76501E5A1CD57F4D87FAEA9DB44730B7F537D9F074",
@@ -562,7 +562,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/batman_2_bmlauncher.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/batman_2_bmlauncher.zip",
         "FileSize": 10351176,
         "InstallFolder": "Binaries\\Win32",
         "MD5": "1A0F35532DFDADCE045BCCCB9AED059D",
@@ -643,7 +643,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/bsp_steamless_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/bsp_steamless_v1.zip",
         "FileSize": 1090967,
         "MD5": "942B5AC858AA88A1644B589A2A3DBED9",
         "Sha256": "5289D07C1ACCFE1D61E5B85DDAD2EB07A671E1222A92843279771FBC2CE981DE",
@@ -659,7 +659,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/common/xliveless.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/common/xliveless.zip",
         "FileSize": 86442,
         "FilesToDelete": [
           "redist\\gfwlivesetup.exe"
@@ -678,7 +678,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/bsp_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/bsp_nointro.zip",
         "FileSize": 2735,
         "InstallFolder": "movies",
         "MD5": "7BDB52D64B83C72FA9D298A87960ECBA",
@@ -724,7 +724,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/bge_fix_v2.7z",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/bge_fix_v2.7z",
         "FileSize": 101876839,
         "FilesToDelete": [
           "sally_clean.bf"
@@ -747,7 +747,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/bge_widescreen.7z",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/bge_widescreen.7z",
         "FileSize": 71905,
         "ConfigFile": "bge.ini",
         "MD5": "660F9F0E6C0AF029E3676F967DFBA249",
@@ -827,7 +827,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/bioshock_infinite_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/bioshock_infinite_nointro.zip",
         "FileSize": 1586,
         "MD5": "555EEFD92FA37B23B59E84482EE1F44E",
         "Sha256": "68BA9D1315E2AE89FFA7FE2CC63E5BBCF5F1AD6631B7C8C8A7630BA62A0E596D",
@@ -895,7 +895,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/common/ddraw_compat_v051.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/common/ddraw_compat_v051.zip",
         "FileSize": 873937,
         "MD5": "196719CEF582E0B18FC37D21C5391B42",
         "Sha256": "5619B9EA29A43E31556533AAB30B5022D15153FB600BAA14C05EE49A744F6D1B",
@@ -941,7 +941,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/blake_stone_bstone_v1_2_16.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/blake_stone_bstone_v1_2_16.zip",
         "FileSize": 1952295,
         "InstallFolder": "Blake Stone - Aliens of Gold",
         "MD5": "987e3711de1b482380117e6598d80ffd",
@@ -967,7 +967,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/blake_stone_bstone_v1_2_16.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/blake_stone_bstone_v1_2_16.zip",
         "FileSize": 1952295,
         "InstallFolder": "Blake Stone - Planet Strike",
         "MD5": "987e3711de1b482380117e6598d80ffd",
@@ -993,7 +993,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/blasphemous-ultrawide-v2_2.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/blasphemous-ultrawide-v2_2.zip",
         "FileSize": 635945,
         "MD5": "e935bbf68d4056ffed01c65164c57f8a",
         "Sha256": "A30A0AC879F720B0FC2B0A70E6B066936D40340F32487BD0A16E52815574C7EA",
@@ -1018,7 +1018,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/blood_2_fix.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/blood_2_fix.zip",
         "FileSize": 3497403,
         "MD5": "17DC3D02204E7621EB838CD91DC04F06",
         "Sha256": "4139884C7A6EC58E0114C586DA4F006385E9E857A31D6F91369B4BFB95555BA1",
@@ -1050,7 +1050,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/lok_blood_omen_2_revamped.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/lok_blood_omen_2_revamped.zip",
         "FileSize": 256353,
         "MD5": "8E3244D2E28B253A2FEF10C628A65D0E",
         "Sha256": "42C068B11A030E784D0E42C7030C7167729EF97F3C577AD8C2E0A444FF545FD4",
@@ -1095,7 +1095,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/build/blood_fs_notblood.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/build/blood_fs_notblood.zip",
         "FileSize": 16429746,
         "InstallFolder": "DOS",
         "MD5": "2FBC8EB1283A6A6D560553ABC33C3E84",
@@ -1116,7 +1116,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/build/blood_fs_raze.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/build/blood_fs_raze.zip",
         "FileSize": 2825,
         "InstallFolder": "DOS",
         "MD5": "E1B518332EAB63C5D9820A8DCDB74AB8",
@@ -1166,7 +1166,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/build/blood_notblood.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/build/blood_notblood.zip",
         "FileSize": 87270790,
         "MD5": "7B69B926EE3F095C5F4412AF9203E05D",
         "Sha256": "0489DBEEC26D46F59173D3D6842753F794BA2C914AFB44E96B5A8729B302CD79",
@@ -1186,7 +1186,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/build/blood_raze.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/build/blood_raze.zip",
         "FileSize": 70844258,
         "MD5": "5C2543C508992B39789BDCD52D8E88A1",
         "Sha256": "ABE43CAD519AB03BD227E5E68D83C07FA0CDFF9149F907E95709F1AA7DFD8E16",
@@ -1261,7 +1261,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/bound_by_flame_ui_fix.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/bound_by_flame_ui_fix.zip",
         "FileSize": 2271963,
         "MD5": "717733E8D2A1BBA55EA0FE4F2EE304F1",
         "Sha256": "8406BB4369099123ABC73F4E4E5D7C1A7DC8B5BF39C2936A8E22BBEBEA229CE4",
@@ -1279,7 +1279,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/boundbyflame_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/boundbyflame_nointro.zip",
         "FileSize": 10174,
         "InstallFolder": "boot\\datapc\\video",
         "MD5": "E24F7AE825C8C5790967AD1979F71C97",
@@ -1302,7 +1302,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/broken_sword_1_font_fix.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/broken_sword_1_font_fix.zip",
         "FileSize": 264750,
         "MD5": "7A4463946579D58245E20FE4F741B6C0",
         "Sha256": "9E69B303B87374DEF77FA9E52DE68BA6F06021628F908EED227ED4E9584EBF4F",
@@ -1339,7 +1339,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/bully_silent_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/bully_silent_v1.zip",
         "FileSize": 63567,
         "ConfigFile": "plugins\\SilentPatchBully.ini",
         "MD5": "C4AE89B39BC89C750500503C2E265582",
@@ -1401,7 +1401,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/caesar3_augustus_v400.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/caesar3_augustus_v400.zip",
         "FileSize": 25746273,
         "MD5": "D22179428FC1556A9652C80A4531CEA4",
         "Sha256": "1D7F53E41920966398115F3974233F9C85EB0020088740BC1FED255ACF8F0249",
@@ -1422,7 +1422,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/caesar3_julius_v1_8_0.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/caesar3_julius_v1_8_0.zip",
         "FileSize": 1741768,
         "MD5": "857b59452f99c957f3507a2bad9c9a4e",
         "Sha256": "C57B7A430AE807C5271C4B07DBACCE6E0BE215C865CD5ABA69E5D07199699430",
@@ -1448,7 +1448,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/cod/cod2-custom-patch-v20251117.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/cod/cod2-custom-patch-v20251117.zip",
         "FileSize": 52438,
         "ConfigFile": "cod2patch.ini",
         "MD5": "084ce255a38fbea4b03e1ebe6b2a30f9",
@@ -1467,7 +1467,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/cod/cod2-ultrawide.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/cod/cod2-ultrawide.zip",
         "FileSize": 740030,
         "MD5": "f7b067845fbdfbbe3df0436a4d8dc9d5",
         "Sha256": "44BB582C8000D7B362289A1B0D866B53323C5E432BB752AA1D6394D0C982F8D4",
@@ -1489,7 +1489,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/cod/codwaw-custom-patch-v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/cod/codwaw-custom-patch-v1.zip",
         "FileSize": 5516992,
         "ConfigFile": "codwawpatch.ini",
         "MD5": "8e19007d0c74304a7c8e7873aa18a1dd",
@@ -1514,7 +1514,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/call_of_juarez_noblackbars.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/call_of_juarez_noblackbars.zip",
         "FileSize": 8547,
         "MD5": "393DD6575F80F1FB238F13750FC6E5A1",
         "Sha256": "9E88CF7F970AA9368CD89A507235504EB9FC4AABC3BCDB4736D182F17F6989D3",
@@ -1530,7 +1530,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/call_of_juarez_ultrawide.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/call_of_juarez_ultrawide.zip",
         "FileSize": 6701424,
         "Variants": [
           "Without Black Bars",
@@ -1644,7 +1644,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/chantelise_drmfree.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/chantelise_drmfree.zip",
         "FileSize": 28618054,
         "MD5": "3AE0A392E9E65B56A110E87BAB9B6ACD",
         "Sha256": "90CFB3CDDFE479040233FD0E10B143D5BA5E8FCFB211B1031EE7298EB2A1DE2D",
@@ -1666,7 +1666,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/openloco_v25_07.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/openloco_v25_07.zip",
         "FileSize": 3762975,
         "MD5": "993a622c97c43636dec96e108908cfd3",
         "Sha256": "C0BFCADB19E6BD330878D9638EA3125F2F45291B8470AD76ECB6E0A6ED935078",
@@ -1732,7 +1732,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/red_alert_3_loading.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/red_alert_3_loading.zip",
         "FileSize": 1079290,
         "MD5": "B53D7982E13BE1ED4D4425A53E38B152",
         "Sha256": "C3029FB29FCC28B754E42BFFF169768962B802AECD1EF6947F252CB9468A034A",
@@ -1792,7 +1792,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/condemned_missing_files.7z",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/condemned_missing_files.7z",
         "FileSize": 86399217,
         "MD5": "9E4AD23DBD42DDAE3611917A5FA60AF6",
         "Sha256": "B0C10EF40317AFAA8C6D39A9C096186A525B2FBCDC0407B5840EE1334E438CF4",
@@ -1834,7 +1834,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/control_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/control_nointro.zip",
         "FileSize": 24441,
         "MD5": "7B5BB2E61DE719E24015487EB914FB2A",
         "Sha256": "B58135641BB221380CAB94103443DE26C8119037840BB62855B24469D1BD1E8D",
@@ -1879,7 +1879,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/crash_ultrawide.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/crash_ultrawide.zip",
         "FileSize": 11476651,
         "MD5": "AE4BB59B7B50F6CA8C63888712803FA0",
         "Sha256": "C13ACE58D281ED46275CA5B1DD2E0FB97EF8D1E431D1FA174F11897492234E23",
@@ -1916,7 +1916,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/crazy_taxi_megapack.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/crazy_taxi_megapack.zip",
         "FileSize": 78528307,
         "MD5": "91325c51d9e7971897ecf52c5fd14b42",
         "Sha256": "10CD06B9F93CEE4C817E5E3EB7691E6BF5150742559BEE8C300E5A6F0A0F07C7",
@@ -2034,7 +2034,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/cyberdimension_neptunia_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/cyberdimension_neptunia_nointro.zip",
         "FileSize": 2392,
         "InstallFolder": "CyberdimensionNeptunia4GoddessesOnline\\Content\\Sound",
         "MD5": "24A07171280BCE9724E4EB8B3D2A0C42",
@@ -2057,7 +2057,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/dark_souls_3_pc_experience_17.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/dark_souls_3_pc_experience_17.zip",
         "FileSize": 102478,
         "InstallFolder": "Game",
         "MD5": "8CF024052A2F34B660E314273358A884",
@@ -2086,7 +2086,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/dark_souls_dsfix_v24.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/dark_souls_dsfix_v24.zip",
         "FileSize": 392119,
         "InstallFolder": "DATA",
         "ConfigFile": "DATA\\DSfix.ini",
@@ -2108,7 +2108,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/dark_souls_dsfixgui_v151.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/dark_souls_dsfixgui_v151.zip",
         "FileSize": 29276,
         "InstallFolder": "DATA",
         "ConfigFile": "DATA\\DSFixGUI.exe",
@@ -2136,7 +2136,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/id/doom_nugget_v4_4_0.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/id/doom_nugget_v4_4_0.zip",
         "FileSize": 24602109,
         "MD5": "4acba362de8c53c52d79cabe71f66a13",
         "Sha256": "8FE8898ED2B36FF57A4ABA2BE6B9B1BF4ED3C69F39857FF229333EAE0E1C746F",
@@ -2155,7 +2155,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/id/doom_nugget_midis.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/id/doom_nugget_midis.zip",
         "FileSize": 739243,
         "MD5": "B5E78DC7C3913328E4062F27D6F3BF62",
         "Sha256": "B2D23ACD02F67E2029A65BCFD7158362B0514588BE32F0064B81317DDB4E5816",
@@ -2200,7 +2200,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/id/doom3_le_v1_5_7.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/id/doom3_le_v1_5_7.zip",
         "FileSize": 284173167,
         "ConfigFile": "d3le\\autoexec.cfg",
         "MD5": "2ca98b84e9a583e7090b70bbeae01f17",
@@ -2220,7 +2220,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/id/doom3_dhewm_v154.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/id/doom3_dhewm_v154.zip",
         "FileSize": 27808919,
         "ConfigFile": "base\\autoexec.cfg",
         "MD5": "C638CD9AF2B14FEDD134B3EF7B2DC21B",
@@ -2247,7 +2247,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/id/doom3_autoexec.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/id/doom3_autoexec.zip",
         "FileSize": 224,
         "InstallFolder": "d3xp",
         "ConfigFile": "d3xp\\autoexec.cfg",
@@ -2297,7 +2297,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/doom_dark_ages_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/doom_dark_ages_nointro.zip",
         "FileSize": 84676,
         "MD5": "2e461c003f057ce8c02b1a5d4800deaa",
         "Sha256": "338D1AB5971A9C1DA5807EA63F8B9ED0F5D7CA38B4FCECD4590837F96E04FAA1",
@@ -2319,7 +2319,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/daikatana_patch13_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/daikatana_patch13_v1.zip",
         "FileSize": 61113179,
         "MD5": "DAC606450866FEE1B095E5518B2141F1",
         "Sha256": "87B809E1F517BA084A021EC3F924B7431A2BCCF0203A463F5D52DDCCB97B3384",
@@ -2361,7 +2361,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/darkstar_one_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/darkstar_one_nointro.zip",
         "FileSize": 277,
         "InstallFolder": "video\\Movies\\Eng",
         "MD5": "70AF41D187306E33B3154F6FD20562B0",
@@ -2384,7 +2384,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/darksiders_2_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/darksiders_2_nointro.zip",
         "FileSize": 1887,
         "MD5": "AB64A2D457F23352241EA2384297E133",
         "Sha256": "8B536DF200D03A9105A70DE98F8352C8047763287F43DB0087453ADF6766B52F",
@@ -2431,7 +2431,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/dead_island_de_essential.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/dead_island_de_essential.zip",
         "FileSize": 14400,
         "InstallFolder": "DI",
         "MD5": "65AA1F21EA3BE43C789CB9F74470FDA9",
@@ -2467,7 +2467,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/dead_island_de_essential.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/dead_island_de_essential.zip",
         "FileSize": 14400,
         "InstallFolder": "DIR",
         "MD5": "65AA1F21EA3BE43C789CB9F74470FDA9",
@@ -2516,7 +2516,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/dead_rising_2_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/dead_rising_2_nointro.zip",
         "FileSize": 1160368,
         "MD5": "4525EF3AFFE8E03B2D01FC4D94076057",
         "Sha256": "3413D9D5E7F8AE50B72CEBDA7EBF7A517DCDC87B9CF1D69970BDC6E694C9B39C",
@@ -2551,7 +2551,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/dead_rising_2_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/dead_rising_2_nointro.zip",
         "FileSize": 1160368,
         "MD5": "4525EF3AFFE8E03B2D01FC4D94076057",
         "Sha256": "3413D9D5E7F8AE50B72CEBDA7EBF7A517DCDC87B9CF1D69970BDC6E694C9B39C",
@@ -2573,7 +2573,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/dead_space_mouse_fix_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/dead_space_mouse_fix_v1.zip",
         "FileSize": 226824,
         "MD5": "A36C677E1998C58E1FC2ABF5070C5B35",
         "Sha256": "BBC042692503F029C6FB8E8E09AA61F02355DD906A99A260D6A77EC1FED77E94",
@@ -2615,7 +2615,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/dead_space_2_mouse_fix_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/dead_space_2_mouse_fix_v1.zip",
         "FileSize": 364732,
         "MD5": "386319AD71703FDEEF070E80F1EAD8E1",
         "Sha256": "3A715DE1D1CFD0DDE8358FCC7CEAF187B128CFCCEE2ECD42E65242B0C19696AF",
@@ -2664,7 +2664,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/deadly_premonition_ultrawide.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/deadly_premonition_ultrawide.zip",
         "FileSize": 439,
         "MD5": "C27D0C4EA503ED3BF678BAA6351FAC81",
         "Sha256": "089F8A995034780FBFF897A695DFDDFCE6164CE98F99F6A9F8F46340339BBE87",
@@ -2683,7 +2683,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/deadly_premonotion_dpfix095.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/deadly_premonotion_dpfix095.zip",
         "FileSize": 1608545,
         "ConfigFile": "DPfix.ini",
         "MD5": "FE2D788A4444C524DEF546E178C9F202",
@@ -2738,7 +2738,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/desperados_resolutions.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/desperados_resolutions.zip",
         "FileSize": 2858460,
         "Variants": [
           "1920x1080",
@@ -2765,7 +2765,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/deusex_deusexe_v8_1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/deusex_deusexe_v8_1.zip",
         "FileSize": 122198,
         "InstallFolder": "System",
         "MD5": "AF3A1FB0C0FDB5DCFE86182ED6F1CC5C",
@@ -2790,7 +2790,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/deus-ex-hr-fixes.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/deus-ex-hr-fixes.zip",
         "FileSize": 4228641,
         "MD5": "E1DCE76A1F6BE6F6AC68024709A5311C",
         "Sha256": "FA2E9C34F2AB3B4A0E04AF248AE9BA79C05BFBBCD48694F23801B462F1B47AD5",
@@ -2830,7 +2830,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/deusex_2_visible_upgrade.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/deusex_2_visible_upgrade.zip",
         "FileSize": 10356262,
         "MD5": "122ED67EC74CB9DC4F98C4F7947785F3",
         "Sha256": "EF8E84A8244600A99DCA3722ECB39330C1FA0A781A1728F588D8551CCECCB5E2",
@@ -2873,7 +2873,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/disciples_glwrapper.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/disciples_glwrapper.zip",
         "FileSize": 13255009,
         "MD5": "98D9CFC19967E78540C677A6C8808A7A",
         "Sha256": "A114A92318CB652C67344CC1C2440C937C9E05E474037FF25CDD97705BFA06BE",
@@ -2897,7 +2897,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/disciples_glwrapper.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/disciples_glwrapper.zip",
         "FileSize": 13255009,
         "MD5": "98D9CFC19967E78540C677A6C8808A7A",
         "Sha256": "A114A92318CB652C67344CC1C2440C937C9E05E474037FF25CDD97705BFA06BE",
@@ -3021,7 +3021,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/divinity_2_patch_v0_97.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/divinity_2_patch_v0_97.zip",
         "FileSize": 14807879,
         "ConfigFile": "data\\globalswitches.xml",
         "MD5": "3C1C8A87382E4B20DCD53A82F0C9EC5C",
@@ -3090,7 +3090,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/dragon_age_4gb.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/dragon_age_4gb.zip",
         "FileSize": 4524866,
         "InstallFolder": "bin_ship",
         "MD5": "33FB5FEF81F896221A64DA86C485F832",
@@ -3107,7 +3107,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/dragon_age_patches.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/dragon_age_patches.zip",
         "FileSize": 134829444,
         "InstallFolder": "{documents}\\BioWare\\Dragon Age",
         "MD5": "47CC97B307F95AD9EE0BF8A1E7FBCDFF",
@@ -3130,7 +3130,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/duke_nukem_2_rigel_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/duke_nukem_2_rigel_v1.zip",
         "FileSize": 2364010,
         "MD5": "303344CFCDE824F22A4E1BAD716BBF91",
         "Sha256": "2BFCE096E3D8D6C229D7EB77D805FAE4EC9D0617D50FB0F9EC3854F471CB4166",
@@ -3155,7 +3155,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/build/duke3d_raze.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/build/duke3d_raze.zip",
         "FileSize": 2818,
         "InstallFolder": "Duke Nukem 3D",
         "MD5": "61A144B1B1BD840E9D2DD5C61D802189",
@@ -3208,7 +3208,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/duke_nukem_mp_enhanced.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/duke_nukem_mp_enhanced.zip",
         "FileSize": 3954993,
         "MD5": "F6F0861871265B21CDE0416F64599FD6",
         "Sha256": "49ED7F991EE271F7055A4EB96E972F5EE81CDAE09AB4C6B91FC254E33AA6E51F",
@@ -3233,7 +3233,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/dungeon-keeper-keeperfx_v1_2_0.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/dungeon-keeper-keeperfx_v1_2_0.zip",
         "FileSize": 428095907,
         "MD5": "278cdef0d01c0ffce1294f04acede825",
         "Sha256": "D620C71CF61E151EA43BE93CC260CBDB8962B4283CE5831BAF277AD0084794CE",
@@ -3310,7 +3310,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/earth_2140_patch_v1_3_0.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/earth_2140_patch_v1_3_0.zip",
         "FileSize": 396900,
         "MD5": "ce579cfd539fe2e42beafd35f5f82f08",
         "Sha256": "F15E4CB0C46EF4ED66B46D05C00889A395A055A98F536037E47C25A86C0DAACC",
@@ -3356,7 +3356,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/enclave_wizard_armor_fix.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/enclave_wizard_armor_fix.zip",
         "FileSize": 3924,
         "MD5": "220AAC293B4C2F3BF8B147C573E19D02",
         "Sha256": "72F3C0F7202CD10819D5D89ADA781267F38671A2BB08A6E06622C85D0450958C",
@@ -3372,7 +3372,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/enclave_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/enclave_nointro.zip",
         "FileSize": 693,
         "InstallFolder": "Sbz1\\Videos",
         "MD5": "CF9ECF1F748B4E110303620EFD602AE0",
@@ -3407,7 +3407,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/eternal_senia_emperium_mod_v1_66.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/eternal_senia_emperium_mod_v1_66.zip",
         "FileSize": 80489596,
         "MD5": "B0EBAFCAED17DC539DA868CEAFBBC6A6",
         "Sha256": "2EA671FCBDCBB6929B1B545D64DA17026F96E6ED85A4A28C1A039A6EEE4DF90E",
@@ -3501,7 +3501,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/fear_dinput_fps_fix.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/fear_dinput_fps_fix.zip",
         "FileSize": 252158,
         "MD5": "6FBE656CA7895CE47AE216022CEB4130",
         "Sha256": "7751627DC7A510D81DD706CDC2DC3ECADD8E2360BFB8C417BEF835C0F199227E",
@@ -3520,7 +3520,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/fear_hud_scaling.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/fear_hud_scaling.zip",
         "FileSize": 86561,
         "Variants": [
           "1080p",
@@ -3548,7 +3548,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/ffx_launcher_v20.7z",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/ffx_launcher_v20.7z",
         "FileSize": 100591514,
         "MD5": "99B3C1E7303C709D1C28EA6FE8A1C899",
         "Sha256": "F6F14BFEAFAD79E5E76A1F0A10E82C31B4461FEF4CDCD797F04014620629CDBB",
@@ -3571,7 +3571,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/ff13_fix_164.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/ff13_fix_164.zip",
         "FileSize": 128835,
         "InstallFolder": "white_data\\prog\\win\\bin",
         "ConfigFile": "white_data\\prog\\win\\bin\\FF13Fix.ini",
@@ -3597,7 +3597,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/ff13_fix_164.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/ff13_fix_164.zip",
         "FileSize": 128835,
         "InstallFolder": "alba_data\\prog\\win\\bin",
         "ConfigFile": "alba_data\\prog\\win\\bin\\FF13Fix.ini",
@@ -3623,7 +3623,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/fable_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/fable_nointro.zip",
         "FileSize": 2299,
         "InstallFolder": "data\\Video",
         "MD5": "BD16680513C44E02D1264F810127FC6E",
@@ -3646,7 +3646,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/faery_official_patch.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/faery_official_patch.zip",
         "FileSize": 12516684,
         "MD5": "CA53000E14207748BF8FAFC569A28EA0",
         "Sha256": "DF363554B20805DFA30EE999CDB19B6604C8BB9F412318CD94F1535AFC38C264",
@@ -3692,7 +3692,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/fallout/fallout1_censorship_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/fallout/fallout1_censorship_v1.zip",
         "FileSize": 820092,
         "MD5": "1D58B4C7687C6BC1C4D9E0732ADD2053",
         "Sha256": "B5DCDDC62B722ACAF19CDDCC6D951C4CEB730937B2FE625A242E0CD58AD13A27",
@@ -3734,7 +3734,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/fallout/fallout1_fixt.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/fallout/fallout1_fixt.zip",
         "FileSize": 70623679,
         "MD5": "9DC98C291FA12F39CA8FA850C696A370",
         "Sha256": "AC5FFFAF6A07A300DFCA596D0F00AE67DAC271DFEA885053B3952A9A2CFF860D",
@@ -3759,7 +3759,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/fallout/fallout2_censorship.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/fallout/fallout2_censorship.zip",
         "FileSize": 4274222,
         "MD5": "4AC8398F370D8A6FD530AC1197C4BCD9",
         "Sha256": "DD05E14D724081D0224AC2E5911E52B7FF56B885C48F72E8D912783E01964B8C",
@@ -3801,7 +3801,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/fallout/fallout2-up-v1_02_33.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/fallout/fallout2-up-v1_02_33.zip",
         "FileSize": 56815304,
         "FilesToDelete": [
           "data\\art\\tiles\\grid000.FRM",
@@ -3872,7 +3872,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/blood_dragon_noserver.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/blood_dragon_noserver.zip",
         "FileSize": 27619637,
         "InstallFolder": "bin",
         "MD5": "DA2787DF106481D709BA2209628488D6",
@@ -3976,7 +3976,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/freedom_force_mouse_fix.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/freedom_force_mouse_fix.zip",
         "FileSize": 1417002,
         "MD5": "4E2B53B9E87E847FA5B5AE6850FDC961",
         "Sha256": "01B6337062EFC6D900DE1C58DF579415BCCA0B26987D64CD077C8FE0EAC248DE",
@@ -3992,7 +3992,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/freedom_force_widescreen.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/freedom_force_widescreen.zip",
         "FileSize": 1330975,
         "MD5": "9BA59F8863E6DD32EAF2EE9013FB28A1",
         "Sha256": "62FB277979D41FE416640F9DA8B03F2B8D413F3BCA89B918AB4E53E4BC8728F5",
@@ -4015,7 +4015,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/freedom_force_2_widescreen.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/freedom_force_2_widescreen.zip",
         "FileSize": 1330970,
         "MD5": "71ECD95FAFFE412075E596E27DF4A0A4",
         "Sha256": "BB32B89C181AFCACA130427F91642D2435007EF1BF370CD04464569383F7F0C2",
@@ -4172,7 +4172,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nopssdk_v1_0_3.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nopssdk_v1_0_3.zip",
         "FileSize": 1708992,
         "MD5": "F04DEB578FE52298B624798CFA490F0E",
         "Sha256": "8B7BA972FF0EFA40282A8C11A24CC83DF413989A8E01A7B9E7BA3F608A71682D",
@@ -4217,7 +4217,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/gta/gta3-essential_v1_2.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/gta/gta3-essential_v1_2.zip",
         "FileSize": 5201457,
         "ConfigFile": "scripts\\GTA3.WidescreenFix.ini",
         "MD5": "22995A32CD578DF4079F5EDA2D0BAD74",
@@ -4244,7 +4244,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/gta/gta3-leftovers_v16_12.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/gta/gta3-leftovers_v16_12.zip",
         "FileSize": 55154214,
         "MD5": "0564580D7B4DE6C930B059B2CACDED13",
         "Sha256": "013AC89270AF4D36B658BD852180C37B92BC35DF4CC75AC7D51D6C212BCE8DFD",
@@ -4284,7 +4284,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/gta3vssa_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/gta3vssa_nointro.zip",
         "FileSize": 1630,
         "InstallFolder": "movies",
         "MD5": "29B7A2F603BA99E85A8BF39AE7E5EAB2",
@@ -4433,7 +4433,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/gta/gta4_limit_removal.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/gta/gta4_limit_removal.zip",
         "FileSize": 179,
         "InstallFolder": "GTAIV",
         "MD5": "C6EE04E2BE811F0765B0039472C1D05F",
@@ -4450,7 +4450,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/gta/gta4-music-plus_v1_0.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/gta/gta4-music-plus_v1_0.zip",
         "FileSize": 634822,
         "InstallFolder": "GTAIV",
         "MD5": "93295AE8B3DC9DF701BE96E94D2BF678",
@@ -4507,7 +4507,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/common/dxvk_x32.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/common/dxvk_x32.zip",
         "FileSize": 4173602,
         "InstallFolder": "GTAIV",
         "MD5": "D98254EF3D3910C818449F5C6A483998",
@@ -4536,7 +4536,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/gta/gtasa-essential_v1_1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/gta/gtasa-essential_v1_1.zip",
         "FileSize": 9974758,
         "ConfigFile": "scripts\\GTASA.WidescreenFix.ini",
         "MD5": "56931C7F2BD2AB924708ECAA1DB6EF2E",
@@ -4602,7 +4602,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/gta/gtasa-skygfx_v1_7.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/gta/gtasa-skygfx_v1_7.zip",
         "FileSize": 644131,
         "MD5": "0B85C221EFB99DAA25B9D1D285169CBD",
         "Sha256": "A2E59227BF44593D5BF263F41A3DDAE9A9C811B0F50834AD7A6536A098A801B9",
@@ -4621,7 +4621,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/gta3vssa_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/gta3vssa_nointro.zip",
         "FileSize": 1630,
         "InstallFolder": "movies",
         "MD5": "29B7A2F603BA99E85A8BF39AE7E5EAB2",
@@ -4724,7 +4724,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/gta/gtavc-essential_v1_2.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/gta/gtavc-essential_v1_2.zip",
         "FileSize": 5588196,
         "ConfigFile": "scripts\\GTAVC.WidescreenFix.ini",
         "MD5": "1E74E50C7EBE2652301FDAE4A2ADBC53",
@@ -4751,7 +4751,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/gta/gtavc-leftovers_v16_07.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/gta/gtavc-leftovers_v16_07.zip",
         "FileSize": 65842730,
         "MD5": "245766A276D17ADABAE8B6C4DEBA5B14",
         "Sha256": "FD798B59C39312B29743BCA5F9C7895F881568AB9C8AB39B784074646B164E87",
@@ -4791,7 +4791,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/gta3vssa_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/gta3vssa_nointro.zip",
         "FileSize": 1630,
         "InstallFolder": "movies",
         "MD5": "29B7A2F603BA99E85A8BF39AE7E5EAB2",
@@ -4947,7 +4947,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/id/heretic_crispy_v7.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/id/heretic_crispy_v7.zip",
         "FileSize": 8350270,
         "InstallFolder": "base",
         "MD5": "F2673F057D67D11BBB5D27CD13FF8095",
@@ -4995,7 +4995,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/id/hexen_crispy_v7.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/id/hexen_crispy_v7.zip",
         "FileSize": 8592867,
         "InstallFolder": "base",
         "MD5": "F752B8EEA97B4C19E4AB6E0FC5CA9A22",
@@ -5021,7 +5021,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/id/hexendd_crispy_v7.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/id/hexendd_crispy_v7.zip",
         "FileSize": 9008055,
         "InstallFolder": "base",
         "MD5": "806EFB8C2867FD6221E7E60ABF8D2187",
@@ -5063,7 +5063,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/hitman/hitman2_widescreen.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/hitman/hitman2_widescreen.zip",
         "FileSize": 2542451,
         "ConfigFile": "scripts\\h2.ini",
         "MD5": "AC673E478BBDB13A2A4F16E112C6EF23",
@@ -5081,7 +5081,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/hitman2_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/hitman2_nointro.zip",
         "FileSize": 585,
         "MD5": "60758D75B77B9393F6F6F34CC20710EB",
         "Sha256": "81AEF579A1B28BA0F715CAE2CF60A85F922D84416BD9EF8BB6C1039C4F9C54B2",
@@ -5106,7 +5106,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/hitman/hitman4_widescreen.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/hitman/hitman4_widescreen.zip",
         "FileSize": 59136,
         "ConfigFile": "h4.ini",
         "MD5": "E5CFF3BB2616BD410F2738DEF9DAD74D",
@@ -5124,7 +5124,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/hitman4_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/hitman4_nointro.zip",
         "FileSize": 1252,
         "MD5": "A043DC91CD302E877D90F7306BE1D204",
         "Sha256": "652F7F4DD600C266D80C0B7150C725BFC9897E6E233D62BE5047E5918567DBBE",
@@ -5146,7 +5146,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/hitman/hitman1_widescreen.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/hitman/hitman1_widescreen.zip",
         "FileSize": 2338700,
         "ConfigFile": "scripts\\h47.ini",
         "MD5": "25583D860EDA97D75F3FAE4F69A4386E",
@@ -5164,7 +5164,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/hitman1_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/hitman1_nointro.zip",
         "FileSize": 221619,
         "InstallFolder": "Cutscenes\\Intro",
         "MD5": "9D542E56522716B32D7CD515FC9BA3A6",
@@ -5187,7 +5187,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/hitman/hitman3_widescreen.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/hitman/hitman3_widescreen.zip",
         "FileSize": 2484585,
         "ConfigFile": "scripts\\h3.ini",
         "MD5": "B76071F61B85EA43990CE0867DC0B40E",
@@ -5205,7 +5205,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/hitman3_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/hitman3_nointro.zip",
         "FileSize": 584,
         "MD5": "B5C942B36A3A8FD09224138A847DA480",
         "Sha256": "0CDC704EBF2869F18A43540A277F42E8899DC66F33D42ED084FCA0E6A1BC3C5C",
@@ -5230,7 +5230,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/hollow_knight_ultrawide.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/hollow_knight_ultrawide.zip",
         "FileSize": 989675,
         "MD5": "CA23DB23F9E8566125AB32FC1E718DAF",
         "Sha256": "3F324A4679A7AAEAAF6302E71618B5935052352A49C7CB0315A25F9923A8A62B",
@@ -5252,7 +5252,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/homefront_custom_patch_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/homefront_custom_patch_v1.zip",
         "FileSize": 3989919,
         "FilesToDelete": [
           "redist\\PhysX_9.09.1112.exe"
@@ -5272,7 +5272,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/homefront_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/homefront_nointro.zip",
         "FileSize": 3694,
         "MD5": "C262B0823673EF964AFF52F14DC63CD8",
         "Sha256": "A95193C9A622E76F084793A2F6C0AC8B2D2B445358C8A1E9AB11217B8D2D8A82",
@@ -5289,7 +5289,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/homefront_physx_fix.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/homefront_physx_fix.zip",
         "FileSize": 1962649,
         "FilesToDelete": [
           "redist\\PhysX_9.09.1112.exe"
@@ -5345,7 +5345,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/hydrophobia_graphics_cleanup_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/hydrophobia_graphics_cleanup_v1.zip",
         "FileSize": 867940,
         "MD5": "27DD31FBE0E72A42DA5550FF26C61BF6",
         "Sha256": "5165F5FA93AF835CA465DE775E61CB2097E3A9B61BD23534E680948B5E6D059C",
@@ -5447,7 +5447,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/incoming_forces_startup_fix.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/incoming_forces_startup_fix.zip",
         "FileSize": 16062,
         "MD5": "DFD77DF9CAF62FD70BA77C6C5792481A",
         "Sha256": "EB74F6EB7748EBB0A877B5B0F0EF19295250A265187DFC843D165419B5277F8A",
@@ -5470,7 +5470,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/jet-set-radio-launcher.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/jet-set-radio-launcher.zip",
         "FileSize": 100732,
         "MD5": "B83A062796CC658F7302C4B91D9721A5",
         "Sha256": "1C01F53C227CDD8D863551365E21065AEA395B4D9454CA1327265B9357A3811C",
@@ -5487,7 +5487,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/jet-set-radio-nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/jet-set-radio-nointro.zip",
         "FileSize": 5910,
         "MD5": "F8C235FA0C8E83CC0C883073B446382B",
         "Sha256": "2217E6D815336B681606629D6FB962E8241FD69DD2501276A7B0D261302A85CB",
@@ -5534,7 +5534,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/kanelynch_fov_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/kanelynch_fov_v1.zip",
         "FileSize": 1149176,
         "ConfigFile": "eASIer.txt",
         "MD5": "BCC424CB8A31DF31314AECA0E0190FC0",
@@ -5557,7 +5557,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/kanelynch_219_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/kanelynch_219_v1.zip",
         "FileSize": 3240732,
         "MD5": "D80FB17DBD91E1962CB2555779289654",
         "Sha256": "0E97F9A59AE403F42A68AB42A839CD00DAAEDE5E8C68FB2F3D00E260043FF27C",
@@ -5573,7 +5573,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/common/xliveless.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/common/xliveless.zip",
         "FileSize": 86442,
         "FilesToDelete": [
           "XLiveRedist\\XLiveRedist01.02.0241.00.msi"
@@ -5622,7 +5622,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/killing_time_community_31.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/killing_time_community_31.zip",
         "FileSize": 25921971,
         "MD5": "70C4BC4AA391657FDB7503DA8899186B",
         "Sha256": "DC5A9FA9B1FA69B50183F01D2CCF0866B2C6B3E11B6BCFD957E9CB3B259D90A9",
@@ -5685,7 +5685,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/kingpin_patch_v11_2.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/kingpin_patch_v11_2.zip",
         "FileSize": 98730,
         "MD5": "948B9D39515AB0E115BD2F03FB12DD6C",
         "Sha256": "A204C6FF3CCB1719D3CC86230FA561580B7771CED497A44B1A55E182BD2A3097",
@@ -5710,7 +5710,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/konung_2_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/konung_2_nointro.zip",
         "FileSize": 371,
         "MD5": "8050DC0169DAE0D7EC0495CA02CBFEBC",
         "Sha256": "197B5DF4B4E362422527BA955A5D10CB1081260127B711639C9175860C015F77",
@@ -5776,7 +5776,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/layers-of-fear-2016-launcher-bypass.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/layers-of-fear-2016-launcher-bypass.zip",
         "FileSize": 332,
         "MD5": "7beba1d15c141186db08b38d1a36d231",
         "Sha256": "37096F5750C925A5D6E8B7DB813993A665BB2E9B839A3ADB0EF7BEF58025B0C6",
@@ -5798,7 +5798,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/lok_defiance_widescreen.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/lok_defiance_widescreen.zip",
         "FileSize": 58764,
         "ConfigFile": "sr3.ini",
         "MD5": "B0152C0C21408CF355B90E480BAA929A",
@@ -5842,7 +5842,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/lok_soul_reaver_sr1patch.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/lok_soul_reaver_sr1patch.zip",
         "FileSize": 216259648,
         "MD5": "EC5A0E16D32458A299F352CAC19F8430",
         "Sha256": "B70772F631916AF2318EB04387193EA4FB58960487A835CC589B5CFC55DF929E",
@@ -5887,7 +5887,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/lok_soul_reaver_2_enhancer.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/lok_soul_reaver_2_enhancer.zip",
         "FileSize": 4905,
         "MD5": "2415FA08A67735D9A2A9C5DA7C8D75B4",
         "Sha256": "1193EA3978D975427C9CFF6DB5165914E1B1DE57F3CC9CE941F170D79610AEA7",
@@ -5906,7 +5906,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/lok_soul_reaver_2_fixer.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/lok_soul_reaver_2_fixer.zip",
         "FileSize": 240267,
         "MD5": "27CFF8D039AEA1E97C088FC028530123",
         "Sha256": "AFC222829EA7EDA6C62C01E38F6A5D4A7326753944D107565F2672CE1CC02A62",
@@ -5955,7 +5955,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/mgrr-fix-v1_9_2.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/mgrr-fix-v1_9_2.zip",
         "FileSize": 159355,
         "ConfigFile": "Metal_Gear_Rising_Revengeance_PCFix.ini",
         "MD5": "3ec972826894884dc4cd4edf9e7944ef",
@@ -6027,7 +6027,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/magicka_fix_v1_4.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/magicka_fix_v1_4.zip",
         "FileSize": 1498193,
         "MD5": "6E8F3A7DF941A020F8912F606BB9C9E9",
         "Sha256": "0065E5745E4381351DA5660D7EF4092462B2F32ABE4CDFCFBDD7744131BF2E1E",
@@ -6052,7 +6052,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/manhunt_fixer_v2.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/manhunt_fixer_v2.zip",
         "FileSize": 9939474,
         "ConfigFile": "d3d8.ini",
         "MD5": "9157640FB85A86C148E1D66122F65710",
@@ -6125,7 +6125,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/mars_war_logs_yellow_artifacts_fix_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/mars_war_logs_yellow_artifacts_fix_v1.zip",
         "FileSize": 1418303,
         "MD5": "DC1DF0F30CC95071E6A8C161DB3FA087",
         "Sha256": "7B9C8F14F73B44326CDD462412567BA01975A8371052EECE4D625711F4C7A112",
@@ -6143,7 +6143,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/mars_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/mars_nointro.zip",
         "FileSize": 3246,
         "InstallFolder": "boot\\datapc\\video",
         "MD5": "D1A57D76B044B68036D19513E6A018F7",
@@ -6233,7 +6233,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/max_payne_jpeg_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/max_payne_jpeg_v1.zip",
         "FileSize": 103873,
         "MD5": "D7E7F47902CD3302E32FDEE8BB5C6F5C",
         "Sha256": "3F9B543AD12BA8D5C33849086F7EF2AF86CEC05E6DD3E247D878966C65FD6D63",
@@ -6249,7 +6249,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/max_payne_indirectsound_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/max_payne_indirectsound_v1.zip",
         "FileSize": 189577,
         "MD5": "EB9A02CB0AECBC9B524E2354C423553A",
         "Sha256": "02292D88FC6A190C24A3C560AB9947FC29E14B7A3B372DF04B4D339D0A4D192E",
@@ -6333,7 +6333,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/max_payne_3_uwfix_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/max_payne_3_uwfix_v1.zip",
         "FileSize": 24705,
         "ConfigFile": "Max Payne 3\\plugins\\MaxPayne3Fix.ini",
         "MD5": "494A500A329CF3D27406C7F9282D184A",
@@ -6353,7 +6353,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/common/asi_loader_640.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/common/asi_loader_640.zip",
         "FileSize": 1083519,
         "InstallFolder": "Max Payne 3",
         "MD5": "70DC92A460350E4D5E74138E3D39736F",
@@ -6376,7 +6376,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/neptune_vs_zombies_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/neptune_vs_zombies_nointro.zip",
         "FileSize": 245,
         "InstallFolder": "data\\ui\\logo",
         "MD5": "6CA4348087F22F5A17CDE48C2E61A379",
@@ -6399,7 +6399,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/neptasm-mod-v1_0_0.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/neptasm-mod-v1_0_0.zip",
         "FileSize": 2587,
         "ConfigFile": "nep.ini",
         "MD5": "07ddb0db68ad633689b160052ddef771",
@@ -6489,7 +6489,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/build/nam_raze.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/build/nam_raze.zip",
         "FileSize": 3023,
         "MD5": "D7611A1F80A605CBAE5D90D382429914",
         "Sha256": "171BAA04586A9FD6483A25D585949B4B7FB794B06F21578F8741C3C01614DBEC",
@@ -6516,7 +6516,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/necrovision_launcher.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/necrovision_launcher.zip",
         "FileSize": 401566,
         "InstallFolder": "Bin",
         "MD5": "834D6E48718CDC82077D269A27B58987",
@@ -6578,7 +6578,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nier_automata_naiom.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nier_automata_naiom.zip",
         "FileSize": 1381951,
         "ConfigFile": "NAIOM-GUI.exe",
         "MD5": "1434115BD225E5FB337D50A7D1F0DC85",
@@ -6601,7 +6601,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nosferatu_widescreen.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nosferatu_widescreen.zip",
         "FileSize": 13409356,
         "Variants": [
           "1024x640",
@@ -6665,7 +6665,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/obscure_widescreen_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/obscure_widescreen_v1.zip",
         "FileSize": 1201580,
         "MD5": "DE6AC315F1B5D30289D76005DDF661F2",
         "Sha256": "DEC6C004F49D6FFD6A7CBF8AD389C51BC1015999511107D6407EC0ED76E831EB",
@@ -6692,7 +6692,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/obscure-2-widescreen-v1_0_0.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/obscure-2-widescreen-v1_0_0.zip",
         "FileSize": 121026,
         "MD5": "e14900a4c5d79870fc9b6d161999805b",
         "Sha256": "6B652E95FC48AEAAEED79E0095110B784E783A83639046548BB17DD68C1A26A5",
@@ -6714,7 +6714,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/oddworld-2-relive_v25_01.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/oddworld-2-relive_v25_01.zip",
         "FileSize": 3306805,
         "MD5": "5a85102ddbcababee3cb2368e3165908",
         "Sha256": "89F875A43F2A014FCE9F9E2583CDC2EAF8A0417F18E229684ED53662530D20FD",
@@ -6757,7 +6757,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/oddworld-1-relive_v25_01.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/oddworld-1-relive_v25_01.zip",
         "FileSize": 3306803,
         "MD5": "85a0612031ed2d7df76dc83f41300fa4",
         "Sha256": "8C98F297E5FF764BA650BF5D588675846A976A5BE73D834338D28634A98C5965",
@@ -6799,7 +6799,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/of_orcs_and_men_yellow_artifacts_fix.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/of_orcs_and_men_yellow_artifacts_fix.zip",
         "FileSize": 1418303,
         "MD5": "DC1DF0F30CC95071E6A8C161DB3FA087",
         "Sha256": "7B9C8F14F73B44326CDD462412567BA01975A8371052EECE4D625711F4C7A112",
@@ -6817,7 +6817,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/of_orcs_and_men_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/of_orcs_and_men_nointro.zip",
         "FileSize": 9732,
         "InstallFolder": "boot\\datapc\\video",
         "MD5": "74D80904E25510F0990FE00D0BBFF0AA",
@@ -6861,7 +6861,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/postal1_fan_patch.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/postal1_fan_patch.zip",
         "FileSize": 11038024,
         "MD5": "9976B3933504258DA7882EC364280A55",
         "Sha256": "81B50121E2AFFF9633D40A077F76525DACBBF68C04E624CE747FDDF91F5E4CDA",
@@ -6905,7 +6905,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/prototype2fix_v1_6.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/prototype2fix_v1_6.zip",
         "FileSize": 1396319,
         "ConfigFile": "prototype_fix.ini",
         "MD5": "54D8F01D8333D8E91338A1C56B175F98",
@@ -6931,7 +6931,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/parkan2_widescreen.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/parkan2_widescreen.zip",
         "FileSize": 1086446,
         "Variants": [
           "16x9",
@@ -6978,7 +6978,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/pathologic_classic_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/pathologic_classic_nointro.zip",
         "FileSize": 6599,
         "MD5": "C764355B64F415092913502D81EAEABA",
         "Sha256": "5AE9D5190A0E4C87025F2966C6CD688CCADA74A9D6B6F05E51535AC4BA7B5E5A",
@@ -7056,7 +7056,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/patrician_3_resolutions_v1_1b.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/patrician_3_resolutions_v1_1b.zip",
         "FileSize": 36175408,
         "Variants": [
           "1152x864",
@@ -7118,7 +7118,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/platypusII_sound_fix.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/platypusII_sound_fix.zip",
         "FileSize": 622805,
         "MD5": "B994E9C2DCACF5CA979446C8F63A3A5E",
         "Sha256": "7FCD2DA09F0F1804E2D2B0C6339E97DF087B7A06B835E619F3631A3733CBB92B",
@@ -7140,7 +7140,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/port_royale_2_easy_fix.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/port_royale_2_easy_fix.zip",
         "FileSize": 689586,
         "MD5": "B1BD1A1E4CE1C976F4925441C06268D4",
         "Sha256": "A971BE5FCE3F713910CE6364D3889D2AE50C3B4BE7E6B92E69BEBF4CFB0940EA",
@@ -7180,7 +7180,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/build/powerslavedos_raze.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/build/powerslavedos_raze.zip",
         "FileSize": 3025,
         "MD5": "F504E1EFC134A6496B2FA0BA81FF82B2",
         "Sha256": "276431CD39DDE72AC2C1B0238B2F5B08A5444882481979BCDFA786DE8D08F8CC",
@@ -7207,7 +7207,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/powerslave_kex_fixes.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/powerslave_kex_fixes.zip",
         "FileSize": 54339,
         "MD5": "C08C87C13F408EBCF74305C398329E61",
         "Sha256": "60313AF9449E9272CB0243D8F1FFD16E2F3EA23B70BC31F5AE26786A3A3D1A37",
@@ -7257,7 +7257,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/id/prey_graphics.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/id/prey_graphics.zip",
         "FileSize": 483,
         "InstallFolder": "base",
         "ConfigFile": "base\\autoexec.cfg",
@@ -7275,7 +7275,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/id/prey_ultrawide.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/id/prey_ultrawide.zip",
         "FileSize": 4885475,
         "InstallFolder": "base",
         "ConfigFile": "base\\autoexec.cfg",
@@ -7299,7 +7299,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/pop_sot_patch_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/pop_sot_patch_v1.zip",
         "FileSize": 54321,
         "ConfigFile": "pop.ini",
         "MD5": "3FD332D672612283797F3B5D4A205D23",
@@ -7375,7 +7375,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/pop_tt_patch_v2.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/pop_tt_patch_v2.zip",
         "FileSize": 3083744,
         "ConfigFile": "patch.ini",
         "MD5": "D3542A5EEB41A672793154950771556B",
@@ -7455,7 +7455,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/pop_ww_patch_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/pop_ww_patch_v1.zip",
         "FileSize": 2628346,
         "ConfigFile": "pop2.ini",
         "MD5": "F18FB3A539A380401126C69263D9CBEA",
@@ -7516,7 +7516,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/snowblind_widescreen_fix_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/snowblind_widescreen_fix_v1.zip",
         "FileSize": 9391,
         "ConfigFile": "snowblind-widescreen.ini",
         "MD5": "BDE59B415C1B526F06F3F71BBB01EDEB",
@@ -7540,7 +7540,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/prototype-fix-v1_8b.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/prototype-fix-v1_8b.zip",
         "FileSize": 8264108,
         "ConfigFile": "prototype_fix.ini",
         "MD5": "3ac54191a5d7b0915dd7a3fd7e633c1c",
@@ -7648,7 +7648,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/quake-4-tweaker_v1_1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/quake-4-tweaker_v1_1.zip",
         "FileSize": 1176597,
         "ConfigFile": "Quake4TweakerGUI.exe",
         "MD5": "A2316BE2A06F1A7BF3C0448281059C2E",
@@ -7667,7 +7667,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/id/quake4_graphics.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/id/quake4_graphics.zip",
         "FileSize": 435,
         "InstallFolder": "q4base",
         "ConfigFile": "q4base\\autoexec.cfg",
@@ -7682,7 +7682,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/id/quake4_ultrawide.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/id/quake4_ultrawide.zip",
         "FileSize": 12152746,
         "InstallFolder": "q4base",
         "ConfigFile": "q4base\\autoexec.cfg",
@@ -7729,7 +7729,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/realms_of_the_haunting_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/realms_of_the_haunting_nointro.zip",
         "FileSize": 216,
         "InstallFolder": "DATA\\GDV",
         "MD5": "1C8E077928FD34AC1503C5B9AD3D9B99",
@@ -7752,7 +7752,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/recettear_drmfree.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/recettear_drmfree.zip",
         "FileSize": 3310334,
         "MD5": "7AE83426EDE6AF22269193E9C68C9200",
         "Sha256": "4FECE744BAA609D10D7BCD2ECF374942B3A4EBD099182C7B50379BD1ED26F71E",
@@ -7796,7 +7796,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/rdr2_no_black_bars_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/rdr2_no_black_bars_v1.zip",
         "FileSize": 265586,
         "MD5": "84CD8AD2AA63E7EF5301C634F35954B1",
         "Sha256": "E8FA30973D475B01E1D66AD31143CEAE1956108189CA527DF121B318D6A9BC98",
@@ -7818,7 +7818,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/red_faction_dashfaction_v180.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/red_faction_dashfaction_v180.zip",
         "FileSize": 4323341,
         "MD5": "F3420F957A8B8BDC21BE62B10C0482F8",
         "Sha256": "DB60F6FD85BBAA832023FEE47A5446DF4CD581AE9064B8550ED028E9C554BE2C",
@@ -7892,7 +7892,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/build/redneck_raze.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/build/redneck_raze.zip",
         "FileSize": 63012282,
         "MD5": "9E613EA32F99C418B2F0394339E7E6B7",
         "Sha256": "BECAE6B478C112792D71FAFB3BE7DFB10193CF2B2449C81E630B034595C9EB1A",
@@ -7920,7 +7920,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/build/redneckra_raze.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/build/redneckra_raze.zip",
         "FileSize": 37421278,
         "MD5": "92E801E169301CFA76CC578426554E01",
         "Sha256": "31126B52046B548173E22F51458F6CF762113961EDD947E0F16BD2F95F21D5B7",
@@ -7971,7 +7971,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/resident_evil/re1_elevator_fix.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/resident_evil/re1_elevator_fix.zip",
         "FileSize": 15559561,
         "MD5": "49692F3609CDA921B5E32B468C119724",
         "Sha256": "954D33C082618F4D4C5F0232CE5FFD9D466FFE7AAD325C04123F760F4F6B0692",
@@ -7987,7 +7987,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/resident_evil/re1_bgm_fix.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/resident_evil/re1_bgm_fix.zip",
         "FileSize": 93906271,
         "MD5": "BAA5E94A1EE7DB1BC32A79D1C58376F0",
         "Sha256": "C200BBCFBABF740EB6BC39953C70F6FF0A65B4883CF6155B39FBCBFE7B34E9EA",
@@ -8105,7 +8105,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/resident_evil/re5_fix_v1_0_4.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/resident_evil/re5_fix_v1_0_4.zip",
         "FileSize": 17656,
         "ConfigFile": "RE5Fix.ini",
         "MD5": "AA3EEF19CB9DC0AE169AD0C88FA302F0",
@@ -8162,7 +8162,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/resident_evil/re7_ethan_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/resident_evil/re7_ethan_v1.zip",
         "FileSize": 438275,
         "MD5": "b1b7e365c6651bcf7efb3c28f6e710a7",
         "Sha256": "CE40BA2EAB627E3D16A3B7037C752FC0E49695C3B04F5E0BF9147E37E2A68E11",
@@ -8178,7 +8178,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/resident_evil/re7_ultrawide.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/resident_evil/re7_ultrawide.zip",
         "FileSize": 4052582,
         "MD5": "217833B8E1B043767AF10F8F683DA12E",
         "Sha256": "62FDCD17437D3FAFD422E685E4E68322391DA4BDFABB85C5CBF8B1F58DFFEE64",
@@ -8222,7 +8222,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/resident_evil/rer_fix_v1_0_0.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/resident_evil/rer_fix_v1_0_0.zip",
         "FileSize": 16812,
         "ConfigFile": "RERevFix.ini",
         "MD5": "18f81473223b83ba35c315fae83eb780",
@@ -8270,7 +8270,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/resident_evil/rer2_raw_mouse_v1_0.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/resident_evil/rer2_raw_mouse_v1_0.zip",
         "FileSize": 9869,
         "MD5": "6d9265637112b2991ad65a9b32b68db3",
         "Sha256": "BA4D9EEC3F796D6A3302D5E4019490230D62E893007E14115375B32C08657642",
@@ -8295,7 +8295,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/resident_evil/re8_ultrawide.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/resident_evil/re8_ultrawide.zip",
         "FileSize": 4066149,
         "MD5": "7E7D7529FE86E9BF977CBCE29638E131",
         "Sha256": "9CA4F068421FDB92F09C796539D210217FA743CDC9ACBDB758C1373197FCD2C4",
@@ -8314,7 +8314,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/id/rtcw_patch_142d.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/id/rtcw_patch_142d.zip",
         "FileSize": 1654787,
         "MD5": "482BE194A3EBF4D0C1EB9CA664834838",
         "Sha256": "2838F1D43EFFC1448F1B225CE392D639F4A4F476FD845CD7004701785910D789",
@@ -8364,7 +8364,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/rott_le_fixes.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/rott_le_fixes.zip",
         "FileSize": 417488,
         "MD5": "8CE7B6C7F6111D4578570A4ECD557121",
         "Sha256": "B064425167B810163A5E4998C8DDF195DEAAC1ED1A331B48C289A8FD9E0B518D",
@@ -8381,7 +8381,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/rott_le_return.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/rott_le_return.zip",
         "FileSize": 62164201,
         "InstallFolder": "return",
         "MD5": "68F43CBA4427395F22C29FC928D35AC6",
@@ -8526,7 +8526,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/star_ocean_4_SO4Fix_v0_9_0.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/star_ocean_4_SO4Fix_v0_9_0.zip",
         "FileSize": 636255,
         "ConfigFile": "SO4Fix.ini",
         "MD5": "80A8F1DF8BD70424EB913FF67EB63B25",
@@ -8555,7 +8555,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/sw_jedi_outcast_academy_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/sw_jedi_outcast_academy_nointro.zip",
         "FileSize": 372,
         "InstallFolder": "GameData\\base",
         "MD5": "312C455392AE87079CA7A298ED17BD8F",
@@ -8578,7 +8578,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/star_wars/dark_forces_2_ojkdf2_v091.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/star_wars/dark_forces_2_ojkdf2_v091.zip",
         "FileSize": 25696463,
         "MD5": "5376C542ADE2532A5A6DDD814B62BB35",
         "Sha256": "D07CEDFED0618B94B9220D9BF0C1725B3C2A9D816AD770CA47549A0A69707702",
@@ -8597,7 +8597,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/sw_jedi_outcast_academy_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/sw_jedi_outcast_academy_nointro.zip",
         "FileSize": 372,
         "InstallFolder": "GameData\\base",
         "MD5": "312C455392AE87079CA7A298ED17BD8F",
@@ -8620,7 +8620,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/star_wars/dark_forces_2_ojkdf2_v091.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/star_wars/dark_forces_2_ojkdf2_v091.zip",
         "FileSize": 25696463,
         "MD5": "5376C542ADE2532A5A6DDD814B62BB35",
         "Sha256": "D07CEDFED0618B94B9220D9BF0C1725B3C2A9D816AD770CA47549A0A69707702",
@@ -8655,7 +8655,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/star_wars/swkotor_16_10_menus.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/star_wars/swkotor_16_10_menus.zip",
         "FileSize": 4714852,
         "Variants": [
           "1024x640",
@@ -8689,7 +8689,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/star_wars/swkotor_16_9_menus.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/star_wars/swkotor_16_9_menus.zip",
         "FileSize": 5896662,
         "Variants": [
           "1024x576",
@@ -8726,7 +8726,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/star_wars/swkotor_21_9_menus.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/star_wars/swkotor_21_9_menus.zip",
         "FileSize": 2360413,
         "Variants": [
           "1280x1080",
@@ -8754,7 +8754,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/star_wars/swkotor_32_9_menus.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/star_wars/swkotor_32_9_menus.zip",
         "FileSize": 1572979,
         "Variants": [
           "1920x540",
@@ -8780,7 +8780,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/star_wars/swkotor_4_3_menus.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/star_wars/swkotor_4_3_menus.zip",
         "FileSize": 4710340,
         "Variants": [
           "800x600",
@@ -8814,7 +8814,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/star_wars/swkotor-spikes_v1_1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/star_wars/swkotor-spikes_v1_1.zip",
         "FileSize": 11007,
         "MD5": "4DC21B24F5DF0656AC55EE218146FC46",
         "Sha256": "F07E5BBBE042BD879C651FE3E34CFD9841AEEFEFC391F9A59A63CDF1A0D5762B",
@@ -8833,7 +8833,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/star_wars/swkotor-restore_v0_8.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/star_wars/swkotor-restore_v0_8.zip",
         "FileSize": 9722134,
         "MD5": "FD007EA4402FEC62104CD8226A2F2D77",
         "Sha256": "54F52363D3F8487A50431BA91D8418B8F9CE198B301015EB0DE7AC3B8AA3C0A8",
@@ -8852,7 +8852,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/star_wars/swkotor_widescreen.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/star_wars/swkotor_widescreen.zip",
         "FileSize": 3210040,
         "ConfigFile": "SUWSF.ini",
         "MD5": "4839C637F847523021C29C923E0AC59A",
@@ -8917,7 +8917,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/star_wars/dark-forces-fengine_v1_22_3.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/star_wars/dark-forces-fengine_v1_22_3.zip",
         "FileSize": 10277393,
         "MD5": "b6b8618af59a5c616b6322602908c4c1",
         "Sha256": "DB951B50B8564BFC9FE370570172F576B80D8EDFC0FEB0133393F3B5A7C5543F",
@@ -9004,7 +9004,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/saints-row-3-launcher_v1_3_2.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/saints-row-3-launcher_v1_3_2.zip",
         "FileSize": 612246,
         "MD5": "4FAAE71724339D20CD47702A1998F935",
         "Sha256": "842E78D8ABC771CAC6F8444041DB655C4F5DF437AB0DE55D1D403F866EDF9C17",
@@ -9035,7 +9035,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/saints_row_3_zpatch_v10.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/saints_row_3_zpatch_v10.zip",
         "FileSize": 1197260,
         "MD5": "DA61E839C4A1B121CD004D4A490A47CB",
         "Sha256": "742D607BB8F5F75A80825B91D7BBE9683060037B81D5B95459FEB19AFB7BE70A",
@@ -9119,7 +9119,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/septerra_core_sr_v1.04.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/septerra_core_sr_v1.04.zip",
         "FileSize": 6029428,
         "ConfigFile": "Septerra.cfg",
         "MD5": "839BD152BE70BC9B7486498FE8212947",
@@ -9145,7 +9145,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/build/sw_raze.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/build/sw_raze.zip",
         "FileSize": 25459009,
         "MD5": "113743B6938DFF6E96DC5CAF0CB4254E",
         "Sha256": "B8B7B2D28CB145ED0D01D6423AE2A070849C51205A8A972EA54AB5DE62D8B7AA",
@@ -9173,7 +9173,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/build/sw_classic_97_raze.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/build/sw_classic_97_raze.zip",
         "FileSize": 25471198,
         "MD5": "230e10ca4fd4d5840cd0f4cb44ddedc3",
         "Sha256": "0A611DEC73D29BD90DB6050DE5B8320E770857048ECFAB3E12FBD7EE3FEE64BD",
@@ -9200,7 +9200,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/sin-dominatrix_v1_2.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/sin-dominatrix_v1_2.zip",
         "FileSize": 8824931,
         "MD5": "eea7e16c0093669521d4b1a243b3bdbd",
         "Sha256": "09D90A4ECFF03CA0AC5ADD5ACB46D08E1786C2EE70EA3F72FDE85E1E70FCA766",
@@ -9291,7 +9291,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/sonic_cd_decompilation_v1_3_2.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/sonic_cd_decompilation_v1_3_2.zip",
         "FileSize": 1430703,
         "ConfigFile": "settings.ini",
         "MD5": "097D270111E7B08BFDF2393E85C23B91",
@@ -9318,7 +9318,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/spec_ops_the_line_custom_v2.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/spec_ops_the_line_custom_v2.zip",
         "FileSize": 2144941,
         "MD5": "a91b7918f8a000678f304bf33a75c851",
         "Sha256": "0EE8C828EE19A5A277F961DDA62E2CDE8487516D821D810CEDD950DA1B54B376",
@@ -9356,7 +9356,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/spec_ops_tl_remove_update_check.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/spec_ops_tl_remove_update_check.zip",
         "FileSize": 86798,
         "InstallFolder": "{documents}\\My Games\\SpecOps-TheLine\\SRGame\\Config",
         "MD5": "A12EE3636560BE1A7313FC90AB4CE465",
@@ -9468,7 +9468,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/startopia_widescreen.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/startopia_widescreen.zip",
         "FileSize": 15411901,
         "Variants": [
           "16x9",
@@ -9540,7 +9540,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/neptune_vs_sega_resolution_fix.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/neptune_vs_sega_resolution_fix.zip",
         "FileSize": 163244,
         "ConfigFile": "nep_config.txt",
         "MD5": "5F1C2B91B3B42C155ED413F2F8678542",
@@ -9564,7 +9564,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/common/ddraw_compat_v054.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/common/ddraw_compat_v054.zip",
         "FileSize": 899716,
         "MD5": "5C465F40E3CCB84E1E0D8A3AA33BFBF6",
         "Sha256": "569C7E0095DE0909D31107F370CBD30A904E53C765333E2AFF172BAC82438137",
@@ -9581,7 +9581,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/syberia_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/syberia_nointro.zip",
         "FileSize": 709,
         "MD5": "B7D63561A6CDFAC98607D05557A686E7",
         "Sha256": "F107AEA97D6956C5DF34B725117A5AAFEBDC9B61A276DB72478496F22DD72752",
@@ -9603,7 +9603,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/syberia_2_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/syberia_2_nointro.zip",
         "FileSize": 460,
         "MD5": "BB16D79E29804CE46DB9CEEAAD25E011",
         "Sha256": "4E43A30FF4FBF4ACFE217B8D2E6AE1A28C61CF1E27FA31BA42D428A2B85E6B7B",
@@ -9732,7 +9732,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/daggerfall-unity_v1_1_1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/daggerfall-unity_v1_1_1.zip",
         "FileSize": 50255661,
         "MD5": "5af120ec4cc544c01b13c4956a23756e",
         "Sha256": "7A9AB036AC43E5F6155E61306EFBF50538CFAA3122ECC315DFC2CBFADD160072",
@@ -9758,7 +9758,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/morrowind_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/morrowind_nointro.zip",
         "FileSize": 492,
         "InstallFolder": "Data Files\\Video",
         "MD5": "3D739F2331C907383F8D3962FFBF5D62",
@@ -9846,7 +9846,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/tlj_scummvm_v271.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/tlj_scummvm_v271.zip",
         "FileSize": 84930817,
         "MD5": "5F3ECA4F67CD5BDC0E87D286C761EC3E",
         "Sha256": "D367396C4449474E2054F0F869E88ACA8CA88121FB00CF56BBA81033D573A57D",
@@ -9891,7 +9891,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/technomancer_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/technomancer_nointro.zip",
         "FileSize": 2820,
         "InstallFolder": "boot\\data\\video",
         "MD5": "4A0846F9B541B78884FBE18ECCEBE544",
@@ -9914,7 +9914,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/thief/thief_1_tfix_127.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/thief/thief_1_tfix_127.zip",
         "FileSize": 85828839,
         "MD5": "CE4F12E5815C1325EF93D5F42F0CB5F1",
         "Sha256": "EA3FC6A00F9CC6BFD098E335B5653081DC1303CA6EB51BDF05B48A04F5675A4C",
@@ -9942,7 +9942,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/thief/thief_3_sneaky.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/thief/thief_3_sneaky.zip",
         "FileSize": 558086948,
         "ConfigFile": "System\\SneakyTweaker.exe",
         "MD5": "480603B97E799A1B7B2BB90B0287E6E1",
@@ -9971,7 +9971,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/thief/thief_2_tfix_127.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/thief/thief_2_tfix_127.zip",
         "FileSize": 472274109,
         "MD5": "31392B722E8DCD4AFCD033EDFC3A863A",
         "Sha256": "BA6D415B4E2D3AD4C82E772CDBBBB6D3C926C3D9379ADCB98992B30522D25446",
@@ -9999,7 +9999,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/timeshift_crashfix.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/timeshift_crashfix.zip",
         "FileSize": 4683471,
         "MD5": "AD7C62A1DBE8CDFEFB61D1CC8092C7A7",
         "Sha256": "F21AB26BDF2E10F823A103B835505ED66E480970A08063785DDD8C9FB5EFFA84",
@@ -10038,7 +10038,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/splinter_cell/sc_loading_screens_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/splinter_cell/sc_loading_screens_v1.zip",
         "FileSize": 3585989,
         "MD5": "CD29724E420BEABC04D52A202008D7FD",
         "Sha256": "59A079626560195EE16A392A73E02FDE97F240EA79227AAF4064A47F4099D84B",
@@ -10051,7 +10051,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/splinter_cell/sc_textures_fix_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/splinter_cell/sc_textures_fix_v1.zip",
         "FileSize": 5799044,
         "MD5": "544E12E2E250DD2ED77F5A824B8FEF25",
         "Sha256": "A49A0BC5B63E7B191DC5E4BD78454622307A024EAD6D117780C716A7C1B8FB0A",
@@ -10085,7 +10085,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/sc_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/sc_nointro.zip",
         "FileSize": 1741,
         "MD5": "CF82E60031D5E0610D00B579EED0C16E",
         "Sha256": "7DD0FB46B15C3065F063F7967611E6107403C88B587514C481CB01CD7F51147F",
@@ -10150,7 +10150,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/scct_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/scct_nointro.zip",
         "FileSize": 1973,
         "MD5": "B0383754971502D7E4902B6C82A7CA6F",
         "Sha256": "D55A59815EE1FA1105BDEE1C16D7940ECB126E4CD567B7A32F3B18262FC6B1AD",
@@ -10220,7 +10220,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/splinter_cell/sc-pandora-no-drm.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/splinter_cell/sc-pandora-no-drm.zip",
         "FileSize": 3611682,
         "FilesToDelete": [
           "UbisoftConnectInstaller.exe"
@@ -10239,7 +10239,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/splinter_cell/sc-pandora-widescreen-v25_01_13.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/splinter_cell/sc-pandora-widescreen-v25_01_13.zip",
         "FileSize": 2287449,
         "ConfigFile": "system\\scripts\\SplinterCellPandoraTomorrow.WidescreenFix.ini",
         "MD5": "a9a99fcf6fe9c791ba0c9bb11a1b70d3",
@@ -10283,7 +10283,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/tomb_raider_6_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/tomb_raider_6_nointro.zip",
         "FileSize": 833,
         "InstallFolder": "data\\FMV",
         "MD5": "822DD88DA8C737A5C23250052F40E64E",
@@ -10306,7 +10306,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/tomb_raider/tomb-raider-1-tr1x_v4_6_1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/tomb_raider/tomb-raider-1-tr1x_v4_6_1.zip",
         "FileSize": 309324998,
         "ConfigFile": "TR1X_ConfigTool.exe",
         "MD5": "19b699525fd2913557b08092259b2c61",
@@ -10380,7 +10380,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/tomb_raider/tr2_tr2main_v090.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/tomb_raider/tr2_tr2main_v090.zip",
         "FileSize": 96943643,
         "ConfigFile": "config.exe",
         "MD5": "9FA9D3CBABE2A2D4A822FB13B30329A4",
@@ -10425,7 +10425,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/tomb_raider/tr3_tomb3_v202.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/tomb_raider/tr3_tomb3_v202.zip",
         "FileSize": 67186154,
         "ConfigFile": "tomb3_ConfigTool.exe",
         "MD5": "66F7DC196BF416916E17C04C19F1BF05",
@@ -10469,7 +10469,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/tomb_raider/tra_ultrawide_v2.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/tomb_raider/tra_ultrawide_v2.zip",
         "FileSize": 1330792,
         "MD5": "B695BC8E77D6478608CEE31BA9393E39",
         "Sha256": "3F9A5DD11DCEC4CB5760757960D604AD190743A9877924E619CF32110DEA5B67",
@@ -10508,7 +10508,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/tomb_raider/tr5_tomb5_v320.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/tomb_raider/tr5_tomb5_v320.zip",
         "FileSize": 1746538,
         "MD5": "449863BE0ADE52F4E5222F134088AE31",
         "Sha256": "0D0CFC98213E2129EEE6CDC92E0CE345E8B4508D4AE23C90BDA23F6863C2C5CA",
@@ -10551,7 +10551,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/tomb_raider/trl_crashfix_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/tomb_raider/trl_crashfix_v1.zip",
         "FileSize": 1957547,
         "MD5": "E076306E6237950945427BD3AEEB1881",
         "Sha256": "D32B4073CF8E9F8C9E1DAD70B00BA804863AD2383DF03B902BB6A5E6DB2EF594",
@@ -10567,7 +10567,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/tomb_raider/trl_ultrawide_v3.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/tomb_raider/trl_ultrawide_v3.zip",
         "FileSize": 1330830,
         "MD5": "5F6913CA21F897BFC2C7A152666825B2",
         "Sha256": "159AE58543F2C5BB28C98E9F9985804C82435993464848614C8C7EAB4FE07E2A",
@@ -10605,7 +10605,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/tomb_raider/tr4_tomb4_v221.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/tomb_raider/tr4_tomb4_v221.zip",
         "FileSize": 87316211,
         "MD5": "17DE369F768900C4B1BA74ACA1540A4C",
         "Sha256": "7C1E5A092DD09FE9EC0156002314DAFFA69B69A0F35E11EFF7BE94CACA1C5EEF",
@@ -10673,7 +10673,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/tffoc_black_screen_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/tffoc_black_screen_v1.zip",
         "FileSize": 402800,
         "MD5": "17A63B857A9F6F934840210C8C7D4C7A",
         "Sha256": "08A2981E1EA9DEC1350A898783126B2889159702FEECD47F99BA46E91737F799",
@@ -10689,7 +10689,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/tffoc_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/tffoc_nointro.zip",
         "FileSize": 3225,
         "MD5": "3AB19E74C46D8D63F71AA5CAB2ECE02D",
         "Sha256": "0FF13FD124188B21972D349305952EC6AC537798098880C61D5DB4895ABE1D3C",
@@ -10711,7 +10711,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/tropico_3_drmfree.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/tropico_3_drmfree.zip",
         "FileSize": 2445999,
         "MD5": "49EC9D4D3751C103115A890D625F07ED",
         "Sha256": "E007F5A885B60FD75E061C6894021C866A020AC818E4AFBED637DECDA6F207A6",
@@ -10817,7 +10817,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/vtmb/vtmb-essential_v11_5_20.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/vtmb/vtmb-essential_v11_5_20.zip",
         "FileSize": 8301435,
         "MD5": "88968bfe1ece1f57f4d1b1106250d237",
         "Sha256": "02C89F6129F2EEF89D6D46061592F03F66A4781D467E298CAA962604BAD5C1B6",
@@ -10835,7 +10835,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/vtmb/vtmb-up_v11_5_20.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/vtmb/vtmb-up_v11_5_20.zip",
         "FileSize": 525721263,
         "MD5": "61254c0c32920b295414b12bfe4d7573",
         "Sha256": "4B58FE4BE3CB71733E0F940CBDC7A38D3D24F1BAC3C1EBD364EAE3065755FA93",
@@ -10854,7 +10854,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/vtmb/vtmb-upp_v11_5_20.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/vtmb/vtmb-upp_v11_5_20.zip",
         "FileSize": 199246077,
         "MD5": "05ff778a3834758cd7534d2bdaee0b45",
         "Sha256": "704290751DC98B75D74EE4E7926235440451C508B5D6F9780031878FBF21D52B",
@@ -10921,7 +10921,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/viking_gfx_mod_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/viking_gfx_mod_v1.zip",
         "FileSize": 17583941,
         "MD5": "6EF1A7E26487E61B0073E7CA200FD842",
         "Sha256": "803C9DE016CAB8D48CD76FC1039E6676F8EE144AB7B23030E6B61EF6FF2AA436",
@@ -10945,7 +10945,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/wrath-launcher-bypass.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/wrath-launcher-bypass.zip",
         "FileSize": 45396,
         "MD5": "353ed0bcb65100cedfff8af11ee67564",
         "Sha256": "DDD7F05112EA61FECE4AC8F8045C49DB8E44F2D54B1C31E3BBAD4BD665195636",
@@ -10964,7 +10964,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/warhammer/dawn_of_war_camerazoom.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/warhammer/dawn_of_war_camerazoom.zip",
         "FileSize": 7544,
         "MD5": "9A28BD5A612C32D13F51662D9A96599D",
         "Sha256": "A888B7E978BDFCC740345711C3AC01BBEE25A685DFA555044BEC7F3F06B342D2",
@@ -10986,7 +10986,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/warhammer/dawn_of_war_widescreen.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/warhammer/dawn_of_war_widescreen.zip",
         "FileSize": 21500386,
         "Variants": [
           "16x9",
@@ -11008,7 +11008,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/warhammer/dawn_of_war_config.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/warhammer/dawn_of_war_config.zip",
         "FileSize": 1266284,
         "MD5": "1731C477AEA1DE8A42C286669387EFCF",
         "Sha256": "EFE42F8749336C80805426FA4D81837AFDB7FCA1D48EB6F1102A59A5CC56D21E",
@@ -11030,7 +11030,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/warhammer/dawn_of_war_camerazoom.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/warhammer/dawn_of_war_camerazoom.zip",
         "FileSize": 7544,
         "MD5": "9A28BD5A612C32D13F51662D9A96599D",
         "Sha256": "A888B7E978BDFCC740345711C3AC01BBEE25A685DFA555044BEC7F3F06B342D2",
@@ -11052,7 +11052,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/warhammer/space_marine_cpu_fix.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/warhammer/space_marine_cpu_fix.zip",
         "FileSize": 13422,
         "MD5": "F82BA4D0C80850479160CB38959614BF",
         "Sha256": "78CB90986F1D6EBB499CA2F404600B2CAC6EF8E41A8873383172DB2427D21A71",
@@ -11074,7 +11074,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/wasteland_2_unofficial_patch_v0_9_4_112.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/wasteland_2_unofficial_patch_v0_9_4_112.zip",
         "FileSize": 5155505,
         "MD5": "9536F4D96CDFD82C29F64CF468792958",
         "Sha256": "E1EBBBEF0F40960ACB4E46EF3D47A154F413DA0A1C61CE3E854CAAEC7BF821E8",
@@ -11100,7 +11100,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/white_day_suis_hack_v1_1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/white_day_suis_hack_v1_1.zip",
         "FileSize": 647296,
         "ConfigFile": "BepInEx\\config\\SuisHack.cfg",
         "MD5": "94502199D0036B257917704595B1A801",
@@ -11126,7 +11126,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/id/wolf3d_ecwolf_v141.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/id/wolf3d_ecwolf_v141.zip",
         "FileSize": 2068180,
         "MD5": "49FA8C627A16DA7B48D404A01ED1EEA4",
         "Sha256": "23489B87AD5E214AE3C7885D834FF5AC74375AD45462B696B1691B91EE8FC1E6",
@@ -11172,7 +11172,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/wwiigi_raze.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/wwiigi_raze.zip",
         "FileSize": 3025,
         "MD5": "642FFF9089E60BBC0B34F190DAE5B1C0",
         "Sha256": "C65B689224848ED376AEACB4232786F22BF12DE7CDED15C8299EF11F59B31DFF",
@@ -11222,7 +11222,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/xiii_uw_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/xiii_uw_v1.zip",
         "FileSize": 4899,
         "FilesToDelete": [
           "system\\User.ini",
@@ -11245,7 +11245,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/xiii_patch_v1.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/xiii_patch_v1.zip",
         "FileSize": 37890878,
         "FilesToDelete": [
           "system\\User.ini",
@@ -11273,7 +11273,7 @@
     "Fixes": [
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/yakuza/yakuza_0_hd.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/yakuza/yakuza_0_hd.zip",
         "FileSize": 46654219,
         "MD5": "7065BD18993528C25E92192CA83DEA0A",
         "Sha256": "502DB8E5D6587E81D61CDB7D8DC1E0075C4777E31BA77AA728FF35DE5F3F82D7",
@@ -11289,7 +11289,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/yakuza/yakuza_0_noborders.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/yakuza/yakuza_0_noborders.zip",
         "FileSize": 672181,
         "MD5": "82E287D788C49D75CAE0AD40F21A598C",
         "Sha256": "A9EE7BE8B2F388906E3819CC38E8A95E403D927864C11A23AE14916C6B18A9D3",
@@ -11305,7 +11305,7 @@
       },
       {
         "$type": "FileFix",
-        "Url": "https://s3-nl.hostkey.com/b8743306-fgsfds/superheater/nointro/yakuza_0_nointro.zip",
+        "Url": "https://bold-sunset-b561.fgsfds-3dd.workers.dev/superheater/nointro/yakuza_0_nointro.zip",
         "FileSize": 58493,
         "MD5": "DB5B6F319C5506085629CD68F610AA5D",
         "Sha256": "63F925F6F1F85170724DB5C38E11356DCFC65D0668EBF18E9E5B606930CE9AE7",

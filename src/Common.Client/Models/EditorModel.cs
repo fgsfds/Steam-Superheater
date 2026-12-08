@@ -528,24 +528,15 @@ public sealed class EditorModel
 
                         using var header = await _httpClient.GetAsync(fixEntity.Url, HttpCompletionOption.ResponseHeadersRead).ConfigureAwait(false);
 
-                        ArgumentNullException.ThrowIfNull(header.Content.Headers.ContentLength);
+                        _ = header.EnsureSuccessStatusCode();
 
                         fixEntity.FileSize = header.Content.Headers.ContentLength;
 
                         if (await _s3Provider.IsS3UrlAsync(fixEntity.Url).ConfigureAwait(false) &&
-                            !fixEntity.IsDisabled)
+                            header.Headers.TryGetValues("x-amz-meta-checksum-sha256", out var checksums) &&
+                            checksums.FirstOrDefault() is { Length: 64 } checksum)
                         {
-                            var hash = header.Headers
-                                .FirstOrDefault(x => x.Key.Equals("x-amz-meta-checksum-sha256"))
-                                .Value
-                                ?.FirstOrDefault();
-
-                            if (hash is null)
-                            {
-                                throw new NullReferenceException(nameof(hash));
-                            }
-
-                            fixEntity.Sha256 = hash;
+                            fixEntity.Sha256 = checksum;
                         }
                         else
                         {
@@ -631,4 +622,3 @@ public sealed class EditorModel
         File.WriteAllText(Path.Combine(folder, "fixes.md"), result);
     }
 }
-

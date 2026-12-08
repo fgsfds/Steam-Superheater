@@ -1,40 +1,69 @@
 name: Fixes database tests
-
 on:
   push:
     branches:
       - master
     paths:
       - 'db/**'
+      - 'src/Tests.Database/**'
+      - 'src/Common.Client/FilesTools/**'
+      - 'src/Common.Axiom/Entities/DataJson.cs'
+      - 'src/Api.Client/**'
+      - '.github/workflows/db-tests.yml'
   pull_request:
     branches:
       - master
     paths:
       - 'db/**'
+      - 'src/Tests.Database/**'
+      - 'src/Common.Client/FilesTools/**'
+      - 'src/Common.Axiom/Entities/DataJson.cs'
+      - 'src/Api.Client/**'
+      - '.github/workflows/db-tests.yml'
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
-
-  test-windows:
-
+  public-storage:
     runs-on: windows-latest
-
     steps:
-    - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 11.0.x
+      - name: Restore dependencies
+        run: dotnet restore
+      - name: Build
+        run: dotnet build --no-restore
+      - name: Test public storage and catalog integrity
+        run: dotnet test --project ./src/Tests.Database/Tests.Database.csproj --no-build --verbosity normal --filter-not-trait 'StoragePermissions=Credentialed' --filter-not-trait 'StoragePermissions=External'
 
-    - name: Setup .NET
-      uses: actions/setup-dotnet@v6
-      with:
-        dotnet-version: 11.0.x
+  external-catalog:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 11.0.x
+      - run: dotnet test --project ./src/Tests.Database/Tests.Database.csproj --filter-trait 'StoragePermissions=External'
 
-    - name: Restore dependencies
-      run: dotnet restore
-
-    - name: Build
-      run: dotnet build --no-restore
-
-    - name: Test fixes database
-      env:
-        MINIO_ACCESS_KEY: ${{ secrets.MINIO_ACCESS_KEY }}
-        MINIO_SECRET_KEY: ${{ secrets.MINIO_SECRET_KEY }}
-      run: dotnet test --project ./src/Tests.Database/Tests.Database.csproj --no-build --verbosity normal
+  protected-storage:
+    if: github.ref == 'refs/heads/master' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: windows-latest
+    environment: cloudflare-storage
+    steps:
+      - uses: actions/checkout@v7
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 11.0.x
+      - name: Build database tests
+        run: dotnet build ./src/Tests.Database/Tests.Database.csproj
+      - name: Test protected uploads and permissions
+        env:
+          UPLOAD_SECRET: ${{ secrets.CLOUDFLARE_UPLOAD_REFERER }}
+        run: dotnet test --project ./src/Tests.Database/Tests.Database.csproj --no-build --verbosity normal --filter-trait 'StoragePermissions=Credentialed'

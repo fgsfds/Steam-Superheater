@@ -1,4 +1,4 @@
-﻿using System.Text.Json;
+using System.Text.Json;
 using Api.Axiom.Interfaces;
 using Api.Axiom.Messages;
 using Common.Axiom;
@@ -157,7 +157,8 @@ public sealed class GitHubApiInterface : IApiInterface
             return new Result<string?>(ResultEnum.Error, null, "Error while getting upload folder from GitHub");
         }
 
-        var url = Path.Combine(uploadFolder, path);
+        var key = string.Join("/", path.Replace('\\', '/').Split('/').Select(Uri.EscapeDataString));
+        var url = new Uri(new Uri(uploadFolder.TrimEnd('/') + '/'), key).AbsoluteUri;
 
         return new Result<string?>(ResultEnum.Success, url, string.Empty);
     }

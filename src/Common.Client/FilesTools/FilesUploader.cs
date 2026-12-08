@@ -31,12 +31,22 @@ public sealed class FilesUploader
     /// <param name="cancellationToken">Cancellation token</param>
     /// <param name="remoteFileName">File name on the s3 server</param>
     /// <returns>True if successfully uploaded</returns>
-    public async Task<Result> UploadFilesAsync(
+    public Task<Result> UploadFilesAsync(
         string folder,
         List<string> files,
         CancellationToken cancellationToken,
         string? remoteFileName = null
         )
+    {
+        return UploadFilesAsync(folder, files, cancellationToken, remoteFileName, null);
+    }
+
+    internal async Task<Result> UploadFilesAsync(
+        string folder,
+        List<string> files,
+        CancellationToken cancellationToken,
+        string? remoteFileName,
+        string? workerReferer)
     {
         _logger.LogInformation($"Uploading {files.Count} file(s)");
 
@@ -60,9 +70,19 @@ public sealed class FilesUploader
 
                 _ = Task.Run(() => { TrackProgress(fileStream, progress); });
 
-                using HttpClient httpClient = new() { Timeout = Timeout.InfiniteTimeSpan };
+                using var handler = new HttpClientHandler { AllowAutoRedirect = workerReferer is null };
+                using var httpClient = new HttpClient(handler) { Timeout = Timeout.InfiniteTimeSpan };
+                using var request = new HttpRequestMessage(HttpMethod.Put, result.ResultObject) { Content = content };
+                if (workerReferer is not null)
+                {
+                    if (request.RequestUri?.Scheme != Uri.UriSchemeHttps ||
+                        !request.Headers.TryAddWithoutValidation("Referer", workerReferer))
+                    {
+                        return new(ResultEnum.Error, "Could not configure the protected Worker upload.");
+                    }
+                }
 
-                using var response = await httpClient.PutAsync(result.ResultObject, content, cancellationToken).ConfigureAwait(false);
+                using var response = await httpClient.SendAsync(request, cancellationToken).ConfigureAwait(false);
 
                 if (!response.IsSuccessStatusCode)
                 {
@@ -106,4 +126,3 @@ public sealed class FilesUploader
         }
     }
 }
-

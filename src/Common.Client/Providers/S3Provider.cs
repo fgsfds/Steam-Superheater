@@ -11,8 +11,8 @@ public sealed class S3Provider
     private readonly IApiInterface _apiInterface;
     private readonly SemaphoreSlim _semaphore = new(1);
 
-    private string? _bucket;
-    private string? _endpoint;
+
+    private volatile Uri? _endpoint;
     private string? _subFolder;
 
     /// <summary>
@@ -34,7 +34,7 @@ public sealed class S3Provider
     {
         await EnsureSettingsAsync().ConfigureAwait(false);
 
-        return $"{_endpoint}/{_bucket}/{_subFolder}/{relativePath}";
+        return new Uri(_endpoint!, _subFolder + "/" + EscapeObjectPath(relativePath)).AbsoluteUri;
     }
 
     /// <summary>
@@ -46,7 +46,7 @@ public sealed class S3Provider
     {
         await EnsureSettingsAsync().ConfigureAwait(false);
 
-        return url.StartsWith(_endpoint!, StringComparison.OrdinalIgnoreCase);
+        return Uri.TryCreate(url, UriKind.Absolute, out var uri) && _endpoint!.IsBaseOf(uri);
     }
 
 
@@ -79,19 +79,28 @@ public sealed class S3Provider
             var data = dataResult.ResultObject;
 
             if (!data.TryGetValue(DataJson.S3Endpoint, out var endpoint) || string.IsNullOrWhiteSpace(endpoint) ||
-                !data.TryGetValue(DataJson.S3Bucket, out var bucket) || string.IsNullOrWhiteSpace(bucket) ||
                 !data.TryGetValue(DataJson.S3SubFolder, out var subFolder) || string.IsNullOrWhiteSpace(subFolder))
             {
                 throw new InvalidOperationException("S3 settings are missing in data.json.");
             }
 
-            _endpoint = endpoint.TrimEnd('/');
-            _bucket = bucket;
-            _subFolder = subFolder.Trim('/');
+            var prefix = subFolder.Trim('/');
+            if (data.TryGetValue(DataJson.S3Bucket, out var legacyBucket) && !string.IsNullOrWhiteSpace(legacyBucket))
+            {
+                prefix = legacyBucket.Trim('/') + "/" + prefix;
+            }
+
+            _subFolder = EscapeObjectPath(prefix);
+            _endpoint = new Uri(endpoint.TrimEnd('/') + '/');
         }
         finally
         {
             _ = _semaphore.Release();
         }
+    }
+
+    private static string EscapeObjectPath(string path)
+    {
+        return string.Join("/", path.Replace('\\', '/').Split('/').Select(Uri.EscapeDataString));
     }
 }
