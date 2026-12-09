@@ -4265,10 +4265,10 @@
       {
         "$type": "FileFix",
         "Url": "https://github.com/ThirteenAG/III.VC.SA.IV.Project2DFX/releases/download/gta3/III.Project2DFX.zip",
-        "FileSize": 3113948,
+        "FileSize": 3997389,
         "InstallFolder": "scripts",
-        "MD5": "D6D1E3656EF914C71F6A3C2293CFA33B",
-        "Sha256": "4C48DA5CF3F6D3ED5A74D0C19D9AAD19B0154A25AEE806639B82C6CE335A6C4F",
+        "MD5": "49E9BEEFBFA964F34CFE2155E4B0024E",
+        "Sha256": "7B20773B1C9A70CF474C399088F6BDD95A6694837F8B8E8B930AD4A233D524D2",
         "Name": "Project2DFX",
         "Guid": "24250f74-7113-4356-a8e0-7a52fc3e8498",
         "Version": "26.09",
@@ -4563,10 +4563,10 @@
       {
         "$type": "FileFix",
         "Url": "https://github.com/ThirteenAG/III.VC.SA.IV.Project2DFX/releases/download/gtasa/SA.Project2DFX.zip",
-        "FileSize": 3181458,
+        "FileSize": 3995356,
         "InstallFolder": "scripts",
-        "MD5": "AEA893E26AE4DB3F41E8CF150C8A0495",
-        "Sha256": "C565EF9EDD2E2146FDDB1AAEA85F10B910FDC5B5ECA1DE830EFA8F889FDB57A6",
+        "MD5": "851F813BB507F98481CA8E61604490DD",
+        "Sha256": "7EA0E2656B4F61D6CFCF94C5A94E775CE77B36BFE44BD3793289EE7078B0ADAE",
         "Name": "Project2DFX",
         "Guid": "fc0104dc-ce35-43ac-a457-ddbabc8308db",
         "Version": "26.09",
@@ -4772,10 +4772,10 @@
       {
         "$type": "FileFix",
         "Url": "https://github.com/ThirteenAG/III.VC.SA.IV.Project2DFX/releases/download/gtavc/VC.Project2DFX.zip",
-        "FileSize": 3110283,
+        "FileSize": 3965115,
         "InstallFolder": "scripts",
-        "MD5": "09893F0AEE21681B2BE55DD807BA0F76",
-        "Sha256": "AD82978D9DFBC02F388A12C192CCB0DE07B76D800361D6566F8FEF2BF03236E9",
+        "MD5": "5370DDC79D092D3A1E51BB6AAC404168",
+        "Sha256": "A0618B11AC0D9F82416F4F59198F59E6614FD61FCA429FCFFD3C8BB2E6A30649",
         "Name": "Project2DFX",
         "Guid": "1728749b-a7fb-4a21-9961-b525d0a4161e",
         "Version": "26.09",
@@ -5998,7 +5998,7 @@
           "#ultrawide",
           "#widescreen"
         ],
-        "IsDisabled": false
+        "IsDisabled": true
       },
       {
         "$type": "FileFix",
@@ -6263,10 +6263,10 @@
       {
         "$type": "FileFix",
         "Url": "https://github.com/ThirteenAG/WidescreenFixesPack/releases/download/mp1/MaxPayne.WidescreenFix.zip",
-        "FileSize": 1228310,
+        "FileSize": 13024676,
         "ConfigFile": "scripts\\MaxPayne.WidescreenFix.ini",
-        "MD5": "AE2A3BCA2820B44DAD1059D9F2042B33",
-        "Sha256": "1A4AC24593CB4BB08681C19C105A74C69ECEE2FF14A5EA9E1B5D6C1DE14A5795",
+        "MD5": "5CA7EE2823662AB58D8662C09EB43D95",
+        "Sha256": "C6983068C2DE056D1734AC3BE4A07900280E90CAADD46F3EE23D1643BE2FEC78",
         "Name": "Widescreen Fix",
         "Guid": "b5106584-27a2-4bc9-b79c-80b244352a71",
         "Version": "20.05",
@@ -6287,10 +6287,10 @@
       {
         "$type": "FileFix",
         "Url": "https://github.com/ThirteenAG/WidescreenFixesPack/releases/download/mp2/MaxPayne2.WidescreenFix.zip",
-        "FileSize": 1226774,
+        "FileSize": 12865752,
         "ConfigFile": "scripts\\MaxPayne2.WidescreenFix.ini",
-        "MD5": "4FDC08E228E7AF789E7C178FCC75588B",
-        "Sha256": "5E0066E87023D2B8C3BB880AFC77E2759C5EEBEB0FDCF79428A3AFA4F8E442FC",
+        "MD5": "AF78B937B75E8868F213D4329A3A1518",
+        "Sha256": "53BCFA5CE5D5A15DB87E8282C5CE517BAFC7DEAA87C561F86C41DBBAB64FCD93",
         "Name": "Widescreen Fix",
         "Guid": "12ccb6bc-100c-4fdb-8d2f-642f0fcb21aa",
         "Version": "20.05",
@@ -8004,10 +8004,10 @@
       {
         "$type": "FileFix",
         "Url": "https://github.com/ThirteenAG/WidescreenFixesPack/releases/download/re1/ResidentEvil.FusionFix.zip",
-        "FileSize": 1141521,
+        "FileSize": 7102164,
         "ConfigFile": "scripts\\ResidentEvil.FusionFix.ini",
-        "MD5": "8071E5F34D0775CB8E3E115161FC4CDC",
-        "Sha256": "69990C92046C0A0C407E45205EC057CF3790707D80D6D96DEEA928479BB5A541",
+        "MD5": "94ECE3A2FD70EC037CE41D2E936941D7",
+        "Sha256": "6610E5AE9A1B242DC4C19DD46D97DFD0464A7F04EEBAC6C0026A967A6B0218E1",
         "WineDllOverrides": [
           "dinput8"
         ],
@@ -8135,10 +8135,10 @@
       {
         "$type": "FileFix",
         "Url": "https://github.com/ThirteenAG/WidescreenFixesPack/releases/download/re6/ResidentEvil6.FusionFix.zip",
-        "FileSize": 1311688,
+        "FileSize": 7019779,
         "ConfigFile": "scripts\\ResidentEvil6.FusionFix.ini",
-        "MD5": "8DE3F4C6F4043A7255937117532B1888",
-        "Sha256": "AB2D83996EFACDC614FA4AC1CA9D22BB21DC262BD5B31EA33C2E19AD7027604E",
+        "MD5": "1655C03CFBD1545625F45AF7C8F65653",
+        "Sha256": "284DF432214DFF99C9B6F9E598FA59336053B76AD5BE5409D7B2B2F0D4A55CBB",
         "WineDllOverrides": [
           "dinput8"
         ],
@@ -9268,10 +9268,10 @@
       {
         "$type": "FileFix",
         "Url": "https://github.com/ThirteenAG/WidescreenFixesPack/releases/download/sniperelite/SniperElite.WidescreenFix.zip",
-        "FileSize": 1191433,
+        "FileSize": 6493915,
         "ConfigFile": "scripts\\SniperElite.WidescreenFix.ini",
-        "MD5": "1D0BC9635F1D6B8F42A647AC7457081E",
-        "Sha256": "1845148D25EBC3B3A32B9AB8E6E01EE8260720803CF35CAA6AA125EC2C469494",
+        "MD5": "6B17EEFABB636C1E2F4E7C6683D42123",
+        "Sha256": "41E7CE7FFA94DE18E4B248CD10470E15940947BE98414404C1B96F88B1D39F00",
         "Name": "Widescreen Fix",
         "Guid": "14ecc28b-10d9-4943-a675-dd5691c7fbb0",
         "Version": "20.05",
@@ -9391,7 +9391,7 @@
         "Tags": [
           "#ultrawide"
         ],
-        "IsDisabled": false
+        "IsDisabled": true
       },
       {
         "$type": "FileFix",
@@ -10108,10 +10108,10 @@
       {
         "$type": "FileFix",
         "Url": "https://github.com/ThirteenAG/WidescreenFixesPack/releases/download/scb/SplinterCellBlacklist.FusionFix.zip",
-        "FileSize": 1348213,
+        "FileSize": 8266614,
         "ConfigFile": "src\\SYSTEM\\scripts\\SplinterCellBlacklist.FusionFix.ini",
-        "MD5": "06D4F064C05A43BB6C89C114C5C13913",
-        "Sha256": "B807D01B849CA7AEAD6C04A43EAA2924809D0741E7007B907E00DA868F33A7FF",
+        "MD5": "242F7B2982469E82722AF04906331AAC",
+        "Sha256": "E7AB5A39F4861E90F1EA56C6F63321823F4D20B154977F563AF3A4E34F5FEB44",
         "Name": "Fusion Mod",
         "Guid": "0717a8a0-2900-4248-9b2c-d0c0f5fe32b7",
         "Version": "26.03",
@@ -10173,10 +10173,10 @@
       {
         "$type": "FileFix",
         "Url": "https://github.com/ThirteenAG/WidescreenFixesPack/releases/download/scc/SplinterCellConviction.FusionFix.zip",
-        "FileSize": 7495033,
+        "FileSize": 8770194,
         "ConfigFile": "src\\system\\scripts\\SplinterCellConviction.FusionFix.ini",
-        "MD5": "5BB3A28FD2F7A5C11F2CB25FD4FA236A",
-        "Sha256": "797A0229BB75C75D42326B9EB2221C392067DD8267A79685F121FDF5D0B98EB3",
+        "MD5": "401B39A0DEF19CB29B2ED8153E72EBEE",
+        "Sha256": "EBC392C5F5E1ADE0D160DFCF0325C53CC528B8683E1C3C7DF115F12E91015E3C",
         "Name": "Fusion Mod",
         "Guid": "98720cc1-8924-46e7-b87a-a58499c65fb9",
         "Version": "26.06",
